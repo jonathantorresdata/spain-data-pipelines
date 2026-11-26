@@ -1,0 +1,18 @@
+# Roadmap
+
+One pipeline per week, five stages each (see [docs/pipeline-standard.md](docs/pipeline-standard.md)).
+Sources are public Spanish open data that need no API key.
+
+| # | Pipeline | Source | Question | Status |
+|---|---|---|---|---|
+| 1 | `unemployment` | SEPE — registered unemployment by municipality, monthly CSV | Where does unemployment fall fastest, and which sectors drive it? | stage 0/5 |
+| 2 | `hotel_occupancy` | INE table 2074 — hotel travellers and overnight stays | How seasonal is tourism in each region, and is the season getting longer? | planned |
+| 3 | `housing_sales` | INE table 6150 — housing transactions | Where are home sales growing, new vs second-hand? | planned |
+| 4 | `rail_punctuality` | Renfe open data — punctuality commitment | Which services meet their punctuality commitment? | planned |
+| 5 | `climate_capitals` | Open-Meteo archive — daily weather for provincial capitals | Which capitals warm fastest since 2000? | planned |
+| 6 | `commuter_rail_ridership` | Renfe open data — commuter ridership by time band | When and where do commuter trains fill up? | planned |
+
+## Progress log
+
+| Date | Pipeline | Stage | Summary |
+|---|---|---|---|
