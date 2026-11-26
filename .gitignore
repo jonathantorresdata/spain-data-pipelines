@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/
+**/dbt/target/
+**/dbt/logs/
+**/dbt/.user.yml
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
