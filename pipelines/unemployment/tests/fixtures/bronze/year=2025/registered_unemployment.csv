@@ -1,0 +1,534 @@
+;;;;PARO REGISTRADO POR MUNICIPIOS DESGLOSADO POR SEXO, TRAMOS DE EDAD Y SECTOR DE LA ACTIVIDAD ECONÓMICA;;;;;;;;;;;;;;;
+Código mes ;mes;Código de CA;Comunidad Autónoma;Codigo Provincia;Provincia;Codigo Municipio; Municipio;total Paro Registrado;Paro hombre edad < 25;Paro hombre edad 25 -45 ;Paro hombre edad >=45;Paro mujer edad < 25;Paro mujer edad 25 -45 ;Paro mujer edad >=45;Paro Agricultura;Paro Industria;Paro Construcción;Paro Servicios;Paro Sin empleo Anterior
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46001;Ademuz;71;6;9;20;<5;17;15;<5;8;8;47;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46002;Ador;80;<5;10;21;<5;16;31;<5;11;8;59;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46003;Atzeneta d'Albaida;70;<5;6;17;<5;10;32;0;25;<5;40;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46004;Agullent;134;<5;13;30;0;17;72;<5;45;<5;81;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46005;Alaquàs;2247;102;285;432;77;457;894;23;316;139;1553;216
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46006;Albaida;384;13;44;77;7;77;166;<5;108;15;230;27
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46007;Albal;1158;53;145;240;32;233;455;21;225;50;801;61
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46008;Albalat de la Ribera;172;<5;21;37;6;47;57;<5;33;11;108;17
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46009;Albalat dels Sorells;178;8;24;32;<5;44;66;<5;25;7;137;8
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46010;Albalat dels Tarongers;80;<5;5;21;<5;18;30;0;9;6;63;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46011;Alberic;580;18;75;103;22;160;202;48;73;41;362;56
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46012;Alborache;72;<5;<5;15;<5;24;23;<5;6;<5;56;7
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46013;Alboraya;1043;41;137;256;37;164;408;8;146;60;771;58
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46014;Albuixech;222;6;35;50;8;44;79;<5;32;14;164;8
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46015;Alcàsser;537;21;68;114;14;133;187;14;76;40;366;41
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46016;Alcàntera de Xúquer;58;<5;10;17;<5;15;11;5;<5;6;41;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46017;Alzira;2890;119;373;566;114;669;1049;120;446;145;1919;260
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46018;Alcublas;31;0;<5;9;0;5;13;<5;<5;0;26;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46019;Alcúdia, l';496;25;67;106;23;142;133;50;75;25;304;42
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46020;Alcúdia de Crespins, l';345;9;29;79;8;67;153;8;61;27;238;11
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46021;Aldaia;2304;89;286;490;90;514;835;22;354;166;1546;216
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46022;Alfafar;1732;47;224;401;55;374;631;15;230;110;1273;104
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46023;Alfauir;22;0;<5;10;<5;<5;6;0;<5;0;18;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46024;Alfara de la Baronia;37;<5;<5;7;<5;8;14;0;<5;<5;31;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46025;Alfara del Patriarca;133;8;13;35;7;29;41;<5;16;12;91;11
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46026;Alfarp;53;<5;11;10;<5;12;14;<5;10;5;31;6
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46027;Alfarrasí;49;<5;8;9;<5;11;19;<5;14;<5;30;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46028;Algar de Palancia;26;<5;5;7;<5;<5;8;0;<5;<5;17;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46029;Algemesí;1443;67;202;292;73;366;443;80;276;92;865;130
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46030;Algimia de Alfara;49;<5;<5;10;<5;13;19;<5;<5;<5;37;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46031;Alginet;671;27;105;134;23;178;204;27;95;35;454;60
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46032;Almàssera;429;14;50;86;17;94;168;8;69;31;303;18
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46033;Almiserà;14;<5;<5;6;0;<5;<5;<5;<5;0;11;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46034;Almoines;147;10;26;34;<5;34;40;<5;15;10;118;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46035;Almussafes;474;14;64;113;10;95;178;5;117;13;318;21
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46036;Alpuente;17;0;<5;5;0;<5;6;0;<5;<5;11;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46037;Alqueria de la Comtessa, l';94;<5;15;26;0;19;30;0;7;9;76;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46038;Andilla;19;0;5;6;<5;<5;6;<5;<5;<5;12;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46039;Anna;105;<5;18;30;<5;17;36;5;19;10;69;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46040;Antella;38;<5;9;8;<5;7;11;<5;<5;<5;28;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46041;Aras de los Olmos;9;0;<5;<5;<5;<5;0;0;<5;<5;6;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46042;Aielo de Malferit;160;6;17;37;5;31;64;12;54;7;83;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46043;Aielo de Rugat;<5;0;<5;<5;0;0;0;<5;0;0;<5;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46044;Ayora;329;9;36;53;17;73;141;12;47;17;241;12
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46045;Barxeta;49;<5;7;9;<5;13;17;<5;6;5;37;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46046;Barx;66;<5;8;24;<5;12;18;5;<5;11;47;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46047;Bèlgida;32;<5;<5;8;<5;8;11;<5;11;<5;15;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46048;Bellreguard;274;14;28;70;9;54;99;5;14;19;233;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46049;Bellús;18;<5;<5;5;<5;<5;6;0;<5;<5;11;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46050;Benagéber;<5;0;0;0;0;<5;<5;0;0;0;<5;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46051;Benaguasil;815;27;104;194;29;184;277;18;135;80;547;35
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46052;Benavites;18;0;6;<5;0;<5;7;0;<5;<5;14;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46053;Beneixida;23;0;5;5;<5;7;5;<5;<5;<5;18;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46054;Benetússer;1113;33;157;218;30;231;444;11;145;65;815;77
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46055;Beniarjó;101;6;10;29;<5;17;35;<5;13;11;76;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46056;Beniatjar;9;0;<5;<5;0;<5;<5;<5;<5;0;6;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46057;Benicolet;11;0;<5;<5;<5;<5;<5;<5;<5;<5;8;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46058;Benifairó de les Valls;87;5;18;12;<5;25;25;<5;10;5;61;9
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46059;Benifairó de la Valldigna;52;<5;9;13;<5;7;17;5;5;<5;35;5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46060;Benifaió;674;22;81;163;20;142;246;14;153;46;401;60
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46061;Beniflá;33;0;<5;<5;<5;6;19;0;<5;<5;30;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46062;Benigànim;270;9;30;68;6;47;110;8;65;10;171;16
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46063;Benimodo;78;5;11;13;<5;19;26;<5;8;5;52;9
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46064;Benimuslem;44;<5;<5;8;<5;13;19;<5;7;<5;33;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46065;Beniparrell;127;8;13;31;7;23;45;<5;17;11;90;7
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46066;Benirredrà;58;0;11;11;<5;11;23;<5;<5;<5;50;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46067;Benisanó;156;6;18;37;<5;32;61;<5;17;18;110;7
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46068;Benissoda;18;0;<5;<5;0;<5;9;0;8;0;10;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46069;Benisuera;8;0;<5;<5;0;<5;<5;0;<5;<5;<5;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46070;Bétera;1243;47;160;281;40;209;506;19;112;98;993;21
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46071;Bicorp;45;0;12;6;0;12;15;<5;<5;<5;35;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46072;Bocairent;187;<5;22;51;<5;28;80;<5;48;16;114;8
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46073;Bolbaite;77;<5;9;18;6;9;33;5;12;5;52;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46074;Bonrepòs i Mirambell;209;7;31;45;8;36;82;<5;30;13;156;8
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46075;Bufali;<5;0;0;0;0;0;<5;0;<5;0;<5;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46076;Bugarra;20;<5;<5;7;0;6;<5;<5;0;<5;13;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46077;Buñol;530;13;66;125;14;109;203;6;111;31;356;26
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46078;Burjassot;3120;139;471;641;126;713;1030;34;295;251;2430;110
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46079;Calles;40;<5;<5;12;0;8;14;0;<5;<5;32;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46080;Camporrobles;54;<5;<5;10;<5;16;23;7;<5;5;37;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46081;Canals;939;22;90;202;17;160;448;31;219;65;575;49
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46082;Canet d'En Berenguer;283;12;37;60;9;65;100;<5;22;15;211;34
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46083;Carcaixent;1221;47;161;218;46;297;452;46;181;76;809;109
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46084;Càrcer;73;<5;9;11;<5;23;24;6;10;<5;49;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46085;Carlet;894;41;128;171;42;251;261;90;106;37;549;112
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46086;Carrícola;<5;0;0;0;0;0;<5;0;0;0;<5;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46087;Casas Altas;6;<5;0;<5;0;<5;<5;0;<5;0;<5;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46088;Casas Bajas;11;0;<5;<5;0;<5;5;0;<5;0;9;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46089;Casinos;178;6;19;41;8;35;69;5;26;13;130;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46090;Castelló de Rugat;63;<5;8;9;0;13;29;<5;14;0;46;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46091;Castellonet de la Conquesta;12;0;<5;<5;0;<5;<5;0;0;<5;11;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46092;Castielfabib;14;<5;0;5;0;<5;<5;0;<5;<5;10;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46093;Catadau;118;7;16;31;<5;26;34;7;22;8;75;6
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46094;Catarroja;2026;63;250;421;64;459;769;26;296;126;1446;132
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46095;Caudete de las Fuentes;34;<5;8;7;<5;7;8;<5;6;0;24;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46096;Cerdà;24;0;8;<5;0;5;7;0;<5;<5;16;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46097;Cofrentes;24;0;<5;6;<5;<5;11;0;<5;<5;21;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46098;Corbera;148;8;14;33;10;35;48;<5;25;<5;106;9
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46099;Cortes de Pallás;28;<5;<5;8;<5;<5;11;<5;<5;<5;22;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46100;Cotes;7;0;0;0;0;<5;5;0;0;0;7;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46101;Quart de les Valls;40;<5;5;5;0;15;14;0;<5;<5;34;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46102;Quart de Poblet;1790;64;223;362;52;368;721;9;220;117;1349;95
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46103;Quartell;50;<5;<5;6;0;15;22;0;<5;7;37;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46104;Quatretonda;81;<5;13;11;<5;25;29;<5;9;<5;63;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46105;Cullera;1357;41;188;325;42;246;515;34;151;87;996;89
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46106;Chelva;132;5;26;28;6;24;43;8;9;8;96;11
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46107;Chella;158;<5;21;44;<5;32;55;6;13;18;111;10
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46108;Chera;34;6;10;8;0;<5;7;5;5;<5;20;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46109;Cheste;410;5;68;85;17;103;132;20;56;37;262;35
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46110;Xirivella;2056;97;299;445;74;421;720;32;284;154;1389;197
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46111;Chiva;864;32;114;171;29;196;322;23;142;38;594;67
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46112;Chulilla;35;<5;<5;10;<5;9;11;<5;7;<5;22;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46113;Daimús;163;7;30;37;<5;23;63;<5;24;7;128;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46114;Domeño;44;<5;5;<5;<5;13;19;<5;<5;<5;35;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46115;Dos Aguas;24;<5;<5;<5;<5;6;6;0;9;<5;14;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46116;Eliana, l';789;23;105;209;19;137;296;<5;105;30;629;23
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46117;Emperador;29;<5;<5;10;<5;<5;11;<5;<5;0;24;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46118;Enguera;295;8;38;65;7;46;131;12;48;20;201;14
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46119;Ènova, l';35;<5;7;6;0;6;15;<5;8;<5;22;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46120;Estivella;63;<5;9;15;0;7;30;<5;7;<5;50;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46121;Estubeny;<5;0;<5;0;0;0;<5;0;0;0;<5;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46122;Faura;145;<5;20;28;<5;34;58;<5;18;6;106;12
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46123;Favara;128;<5;19;26;5;22;52;<5;19;10;94;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46124;Fontanars dels Alforins;37;<5;6;5;0;7;16;<5;<5;<5;22;5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46125;Fortaleny;54;0;7;11;<5;8;24;<5;9;0;42;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46126;Foios;353;10;36;86;8;78;135;9;58;18;252;16
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46127;Font d'En Carròs, la;217;9;22;52;6;65;63;<5;7;26;173;7
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46128;Font de la Figuera, la;110;<5;10;16;5;22;55;6;18;<5;80;5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46129;Fuenterrobles;32;0;<5;6;<5;6;16;<5;<5;0;24;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46130;Gavarda;38;0;8;6;<5;10;12;<5;5;5;24;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46131;Gandia;5237;201;703;1151;167;1073;1942;125;395;349;4222;146
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46132;Genovés;126;8;14;18;<5;31;53;<5;22;10;88;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46133;Gestalgar;32;0;<5;7;0;13;9;<5;6;<5;23;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46134;Gilet;170;5;19;32;5;36;73;<5;19;11;130;7
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46135;Godella;541;19;72;148;11;111;180;<5;56;40;433;9
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46136;Godelleta;194;<5;22;55;9;28;77;7;40;12;120;15
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46137;Granja de la Costera, la;<5;0;0;0;0;<5;<5;0;0;0;<5;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46138;Guadasséquies;20;<5;<5;<5;<5;7;5;<5;<5;0;13;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46139;Guadassuar;191;<5;27;48;8;41;65;6;41;19;117;8
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46140;Guardamar de la Safor;26;<5;6;9;0;<5;9;<5;0;<5;23;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46141;Higueruelas;27;<5;<5;5;0;6;13;<5;<5;0;19;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46142;Jalance;24;0;6;<5;0;5;9;0;<5;<5;17;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46143;Xeraco;223;11;27;55;7;55;68;8;10;17;183;5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46144;Jarafuel;31;<5;<5;7;<5;5;11;<5;<5;0;28;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46145;Xàtiva;1944;63;267;408;61;403;742;61;238;121;1394;130
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46146;Xeresa;63;<5;17;14;<5;15;14;<5;5;<5;54;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46147;Llíria;1748;70;261;367;65;387;598;42;185;147;1257;117
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46148;Loriguilla;131;10;12;24;6;31;48;6;9;6;100;10
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46149;Losa del Obispo;24;<5;<5;<5;0;5;10;<5;<5;<5;19;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46150;Llutxent;81;<5;11;22;0;18;27;<5;7;9;64;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46151;Llocnou d'En Fenollet;38;<5;6;7;<5;8;14;<5;0;<5;32;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46152;Llocnou de la Corona;11;0;0;<5;<5;<5;5;0;<5;<5;8;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46153;Llocnou de Sant Jeroni;26;0;<5;6;0;5;13;<5;<5;<5;22;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46154;Llanera de Ranes;73;8;9;16;<5;12;26;<5;13;6;46;7
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46155;Llaurí;64;<5;11;23;<5;12;15;<5;9;6;47;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46156;Llombai;104;<5;8;26;<5;26;37;11;14;<5;74;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46157;Llosa de Ranes, la;155;<5;17;23;5;34;72;<5;15;12;115;11
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46158;Macastre;94;<5;7;27;6;22;29;0;16;<5;62;14
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46159;Manises;2404;102;304;501;96;517;884;32;290;141;1810;131
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46160;Manuel;134;<5;16;28;<5;31;55;7;21;10;93;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46161;Marines;96;<5;8;28;<5;22;35;<5;12;<5;79;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46162;Massalavés;104;<5;11;21;<5;31;36;<5;15;<5;68;13
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46163;Massalfassar;114;<5;20;26;<5;22;44;<5;18;<5;86;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46164;Massamagrell;967;38;127;218;36;181;367;19;123;78;694;53
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46165;Massanassa;630;19;82;125;19;143;242;<5;85;42;457;43
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46166;Meliana;593;23;77;136;14;117;226;10;68;37;443;35
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46167;Millares;44;0;<5;7;<5;7;25;<5;<5;<5;37;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46168;Miramar;140;5;23;30;<5;28;53;5;12;5;116;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46169;Mislata;2797;69;377;581;77;590;1103;24;281;190;2042;260
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46170;Mogente/Moixent;250;5;27;45;7;55;111;12;47;7;177;7
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46171;Moncada;1179;47;167;267;48;200;450;15;138;100;841;85
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46172;Montserrat;556;10;58;146;10;129;203;15;85;54;393;9
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46173;Montaverner;103;<5;19;28;0;13;41;<5;39;5;52;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46174;Montesa;66;<5;7;6;<5;19;31;<5;7;5;47;5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46175;Montitxelvo/Montichelvo;22;0;6;5;<5;6;<5;0;<5;6;13;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46176;Montroy;214;6;27;57;5;49;70;6;40;22;141;5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46177;Museros;381;17;47;78;11;94;134;<5;56;26;274;23
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46178;Náquera;412;17;46;85;17;87;160;5;51;33;318;5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46179;Navarrés;170;<5;16;34;<5;49;66;6;29;8;122;5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46180;Novelé/Novetlè;39;0;5;15;0;6;13;<5;<5;<5;29;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46181;Oliva;1556;39;200;345;56;371;545;68;100;151;1184;53
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46182;Olocau;133;5;16;38;<5;23;47;<5;16;8;99;8
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46183;Olleria, l';477;16;46;99;14;94;208;14;122;22;287;32
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46184;Ontinyent;2387;63;295;489;75;464;1001;74;572;132;1414;195
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46185;Otos;21;0;<5;5;0;5;8;0;<5;<5;16;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46186;Paiporta;1742;61;206;368;48;356;703;20;299;110;1251;62
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46187;Palma de Gandía;81;<5;11;20;<5;19;26;0;8;5;67;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46188;Palmera;49;0;9;11;0;11;18;0;<5;<5;43;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46189;Palomar, el;31;0;7;<5;0;6;14;0;12;0;18;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46190;Paterna;4714;153;653;981;150;1090;1687;42;451;411;3665;145
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46191;Pedralba;197;6;18;61;6;40;66;12;29;17;128;11
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46192;Petrés;58;<5;<5;18;<5;12;20;0;5;<5;47;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46193;Picanya;617;22;89;131;18;117;240;7;107;29;454;20
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46194;Picassent;1382;49;187;306;34;294;512;37;222;80;938;105
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46195;Piles;131;5;13;35;<5;36;39;10;8;5;104;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46196;Pinet;10;0;<5;<5;0;0;5;<5;0;0;9;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46197;Polinyà de Xúquer;120;6;11;28;<5;31;40;<5;13;10;87;6
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46198;Potríes;51;<5;6;10;5;14;12;<5;<5;<5;42;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46199;Pobla de Farnals, la;458;15;56;107;9;107;164;7;55;33;342;21
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46200;Pobla del Duc, la;46;<5;7;12;<5;7;17;<5;7;<5;31;6
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46201;Puebla de San Miguel;<5;0;<5;0;0;0;0;0;<5;0;<5;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46202;Pobla de Vallbona, la;1469;64;203;301;54;298;549;25;209;113;1061;61
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46203;Pobla Llarga, la;202;10;26;35;8;58;65;<5;23;9;143;24
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46204;Puig de Santa Maria, el;448;18;61;120;14;70;165;6;53;27;344;18
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46205;Puçol;977;37;121;167;27;238;387;15;115;64;729;54
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46206;Quesa;52;<5;10;16;0;8;16;<5;8;<5;38;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46207;Rafelbunyol;504;23;67;88;16;118;192;8;77;27;372;20
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46208;Rafelcofer;64;<5;8;13;<5;19;22;<5;6;8;48;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46209;Rafelguaraf;80;<5;13;23;<5;16;23;6;17;8;48;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46210;Ráfol de Salem;22;<5;<5;<5;0;6;10;0;6;<5;13;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46211;Real de Gandía;118;<5;18;30;<5;24;40;<5;12;8;95;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46212;Real;134;<5;14;30;0;37;51;10;30;9;83;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46213;Requena;1049;35;130;164;45;230;445;125;157;53;659;55
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46214;Riba-roja de Túria;1289;38;157;279;45;265;505;20;155;96;970;48
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46215;Riola;91;5;6;21;<5;21;35;<5;16;7;57;9
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46216;Rocafort;272;9;39;64;7;45;108;0;22;14;235;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46217;Rotglà i Corberà;66;5;15;7;<5;12;24;0;8;5;48;5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46218;Rótova;44;5;6;11;<5;8;12;0;12;<5;29;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46219;Rugat;<5;0;0;<5;0;<5;0;0;0;<5;<5;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46220;Sagunto/Sagunt;4431;185;605;917;173;1088;1463;93;443;308;3116;471
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46221;Salem;16;<5;<5;<5;0;<5;9;0;5;0;11;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46222;Sant Joanet;17;0;6;6;0;<5;<5;<5;<5;<5;11;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46223;Sedaví;750;25;93;171;21;124;316;8;110;41;549;42
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46224;Segart;15;0;<5;5;0;<5;<5;0;<5;<5;13;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46225;Sellent;29;<5;<5;8;<5;7;10;0;<5;<5;25;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46226;Sempere;<5;0;0;<5;0;0;<5;0;<5;0;<5;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46227;Senyera;40;<5;10;7;<5;11;9;0;6;<5;28;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46228;Serra;208;5;25;60;<5;46;70;6;25;16;160;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46229;Siete Aguas;62;0;6;16;<5;14;22;0;11;<5;46;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46230;Silla;1383;65;184;296;37;307;494;26;209;67;956;125
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46231;Simat de la Valldigna;126;<5;17;26;7;31;43;6;6;<5;106;5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46232;Sinarcas;56;0;10;11;<5;14;17;9;8;<5;35;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46233;Sollana;244;10;35;53;8;62;76;7;41;12;164;20
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46234;Sot de Chera;25;<5;7;<5;<5;7;6;<5;0;<5;21;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46235;Sueca;1567;60;205;342;44;330;586;39;237;123;1062;106
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46236;Sumacàrcer;42;<5;<5;15;<5;12;11;<5;0;<5;35;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46237;Tavernes Blanques;515;18;64;110;16;100;207;<5;81;38;354;38
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46238;Tavernes de la Valldigna;861;23;108;163;31;233;303;31;85;50;635;60
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46239;Teresa de Cofrentes;21;<5;<5;5;<5;<5;8;0;<5;<5;15;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46240;Terrateig;13;<5;<5;<5;<5;<5;5;0;<5;<5;10;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46241;Titaguas;19;0;<5;<5;0;<5;9;<5;<5;0;12;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46242;Torrebaja;21;<5;<5;7;0;6;5;5;<5;<5;11;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46243;Torrella;6;0;<5;<5;0;<5;0;0;0;0;6;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46244;Torrent;6479;252;824;1291;260;1484;2368;182;1131;521;4296;349
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46245;Torres Torres;40;<5;5;13;<5;8;12;<5;6;<5;27;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46246;Tous;48;0;8;11;<5;5;23;<5;<5;<5;40;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46247;Tuéjar;78;<5;8;22;<5;15;30;8;7;6;55;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46248;Turís;360;14;44;84;7;81;130;27;49;31;231;22
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46249;Utiel;566;17;63;106;22;121;237;59;102;29;349;27
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46250;Valencia;47176;1351;6841;10861;1241;10085;16797;627;3988;2859;36849;2853
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46251;Vallada;162;9;14;37;<5;30;70;<5;24;<5;123;8
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46252;Vallanca;6;<5;0;<5;0;0;<5;0;<5;0;5;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46253;Vallés;6;<5;<5;0;0;0;<5;0;<5;0;<5;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46254;Venta del Moro;39;<5;<5;7;<5;14;14;<5;5;0;28;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46255;Villalonga;223;5;33;60;8;45;72;5;27;14;173;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46256;Vilamarxant;771;29;97;172;28;186;259;11;113;52;558;37
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46257;Castelló;281;11;43;60;10;63;94;14;36;20;194;17
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46258;Villar del Arzobispo;190;7;17;49;10;39;68;12;29;7;135;7
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46259;Villargordo del Cabriel;24;<5;<5;<5;<5;10;6;<5;<5;0;17;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46260;Vinalesa;146;8;18;35;<5;33;50;<5;21;7;102;13
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46261;Yátova;113;8;17;28;<5;26;32;<5;23;12;70;5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46262;Yesa, La;6;0;0;<5;<5;<5;<5;0;<5;0;5;0
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46263;Zarra;20;<5;<5;8;0;<5;5;<5;<5;<5;13;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46902;Gátova;45;<5;9;16;<5;<5;14;0;7;7;30;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46903;San Antonio de Benagéber;356;9;35;77;<5;66;165;<5;41;21;289;<5
+202501;Enero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46904;Benicull de Xúquer;60;<5;8;16;<5;14;18;<5;7;8;43;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46001;Ademuz;70;6;10;17;<5;18;15;<5;8;9;45;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46002;Ador;80;<5;12;19;<5;14;32;<5;11;9;58;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46003;Atzeneta d'Albaida;72;5;<5;16;<5;12;31;0;21;<5;45;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46004;Agullent;131;<5;12;27;0;18;71;<5;43;<5;81;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46005;Alaquàs;2204;101;273;436;79;441;874;21;316;142;1500;225
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46006;Albaida;382;10;41;73;6;83;169;<5;109;15;226;29
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46007;Albal;1161;56;144;241;33;227;460;23;224;51;794;69
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46008;Albalat de la Ribera;167;7;21;37;5;43;54;<5;34;11;102;17
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46009;Albalat dels Sorells;181;8;28;30;<5;43;68;<5;25;6;139;8
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46010;Albalat dels Tarongers;79;<5;5;23;<5;15;33;<5;10;5;62;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46011;Alberic;574;17;72;104;22;158;201;49;70;39;363;53
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46012;Alborache;70;<5;6;12;<5;22;24;<5;7;<5;55;6
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46013;Alboraya;1033;38;131;245;37;172;410;8;139;57;767;62
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46014;Albuixech;226;6;33;56;9;40;82;5;30;16;165;10
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46015;Alcàsser;536;27;66;114;14;131;184;14;77;34;367;44
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46016;Alcàntera de Xúquer;55;<5;8;16;5;12;13;6;<5;<5;39;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46017;Alzira;2823;121;364;540;121;642;1035;119;437;135;1873;259
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46018;Alcublas;28;0;<5;9;0;<5;13;<5;<5;0;24;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46019;Alcúdia, l';482;27;58;105;24;136;132;48;71;24;299;40
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46020;Alcúdia de Crespins, l';339;8;29;75;7;64;156;7;65;25;230;12
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46021;Aldaia;2208;91;278;453;88;490;808;21;344;144;1490;209
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46022;Alfafar;1701;47;218;394;58;367;617;13;223;108;1242;115
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46023;Alfauir;21;0;<5;7;<5;6;6;0;<5;0;17;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46024;Alfara de la Baronia;39;<5;5;8;<5;8;14;0;<5;<5;33;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46025;Alfara del Patriarca;125;6;12;32;6;29;40;<5;15;10;88;9
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46026;Alfarp;49;<5;10;10;<5;9;13;<5;11;5;25;7
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46027;Alfarrasí;48;<5;8;8;<5;10;20;<5;13;<5;30;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46028;Algar de Palancia;27;<5;5;7;<5;<5;8;0;5;<5;17;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46029;Algemesí;1401;62;199;279;72;352;437;80;264;90;849;118
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46030;Algimia de Alfara;44;<5;<5;8;<5;13;17;<5;<5;<5;35;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46031;Alginet;653;33;98;123;22;172;205;25;98;30;438;62
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46032;Almàssera;408;13;46;83;15;87;164;8;67;29;287;17
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46033;Almiserà;14;<5;<5;5;0;<5;<5;<5;<5;0;12;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46034;Almoines;142;8;26;35;<5;30;41;<5;16;10;113;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46035;Almussafes;452;10;59;110;10;90;173;<5;115;11;299;23
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46036;Alpuente;17;0;<5;5;0;<5;6;0;<5;<5;11;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46037;Alqueria de la Comtessa, l';91;<5;15;27;0;18;27;0;7;9;73;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46038;Andilla;18;0;5;6;<5;<5;5;<5;<5;<5;12;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46039;Anna;105;<5;17;29;<5;19;35;<5;17;11;70;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46040;Antella;33;<5;8;10;0;5;9;<5;5;<5;23;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46041;Aras de los Olmos;9;0;0;<5;<5;6;0;0;<5;<5;6;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46042;Aielo de Malferit;157;7;17;38;5;28;62;11;56;7;79;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46043;Aielo de Rugat;<5;0;<5;<5;0;0;0;<5;0;0;<5;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46044;Ayora;317;6;36;51;13;73;138;12;45;17;231;12
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46045;Barxeta;51;<5;7;9;<5;12;19;<5;6;5;39;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46046;Barx;61;<5;5;26;<5;11;16;5;<5;10;42;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46047;Bèlgida;29;<5;<5;7;0;10;10;<5;10;<5;15;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46048;Bellreguard;261;13;25;69;10;49;95;<5;13;17;225;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46049;Bellús;23;0;<5;8;<5;<5;7;0;<5;<5;15;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46050;Benagéber;<5;0;0;0;0;<5;<5;0;0;0;<5;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46051;Benaguasil;803;31;104;189;26;181;272;19;126;81;539;38
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46052;Benavites;19;0;7;<5;0;5;6;0;<5;<5;16;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46053;Beneixida;24;0;5;5;<5;8;5;<5;<5;<5;19;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46054;Benetússer;1092;35;144;211;27;231;444;13;142;63;797;77
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46055;Beniarjó;93;5;10;26;<5;15;33;<5;13;10;69;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46056;Beniatjar;9;0;<5;<5;0;<5;<5;<5;<5;0;6;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46057;Benicolet;8;0;<5;<5;0;<5;<5;0;0;<5;7;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46058;Benifairó de les Valls;85;5;15;14;<5;24;26;<5;11;5;60;7
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46059;Benifairó de la Valldigna;51;<5;8;14;<5;7;17;5;6;<5;33;5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46060;Benifaió;673;23;87;154;19;140;250;13;156;39;405;60
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46061;Beniflá;34;<5;<5;5;<5;7;19;0;<5;<5;32;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46062;Benigànim;260;10;29;61;6;51;103;9;62;10;164;15
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46063;Benimodo;80;5;12;13;<5;18;28;<5;6;5;57;8
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46064;Benimuslem;41;<5;<5;6;<5;12;20;<5;5;<5;32;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46065;Beniparrell;119;8;10;28;6;24;43;<5;17;10;85;5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46066;Benirredrà;55;<5;8;9;<5;11;22;0;<5;<5;49;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46067;Benisanó;152;<5;19;38;<5;30;59;<5;16;20;106;7
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46068;Benissoda;17;0;<5;<5;0;<5;9;0;7;0;10;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46069;Benisuera;9;0;<5;<5;0;<5;<5;0;<5;<5;5;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46070;Bétera;1212;45;153;263;39;212;500;18;109;95;970;20
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46071;Bicorp;42;<5;9;6;0;10;16;<5;<5;<5;34;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46072;Bocairent;180;<5;21;49;<5;26;78;<5;50;14;108;7
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46073;Bolbaite;80;<5;9;19;5;9;36;<5;13;<5;56;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46074;Bonrepòs i Mirambell;200;<5;31;48;8;27;82;<5;28;12;150;8
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46075;Bufali;5;0;<5;0;0;0;<5;0;<5;0;<5;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46076;Bugarra;17;<5;<5;5;0;<5;<5;<5;0;<5;11;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46077;Buñol;506;10;55;122;13;109;197;6;104;26;344;26
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46078;Burjassot;3063;148;441;640;131;688;1015;34;296;246;2380;107
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46079;Calles;39;<5;<5;12;0;7;14;0;<5;<5;32;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46080;Camporrobles;54;<5;6;9;<5;14;23;7;<5;5;37;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46081;Canals;893;23;76;184;15;164;431;35;215;55;539;49
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46082;Canet d'En Berenguer;277;12;38;59;7;60;101;<5;20;16;205;34
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46083;Carcaixent;1193;45;145;216;47;295;445;45;177;68;795;108
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46084;Càrcer;67;<5;10;10;<5;21;21;6;9;<5;44;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46085;Carlet;895;46;123;170;43;258;255;84;99;37;552;123
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46086;Carrícola;<5;0;0;0;0;0;<5;0;0;0;<5;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46087;Casas Altas;5;<5;0;<5;0;<5;<5;0;<5;0;<5;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46088;Casas Bajas;9;0;<5;<5;0;<5;<5;0;<5;0;7;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46089;Casinos;160;6;17;39;<5;27;67;<5;24;12;118;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46090;Castelló de Rugat;68;<5;9;9;0;19;28;<5;11;<5;53;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46091;Castellonet de la Conquesta;12;0;<5;<5;0;<5;<5;0;0;<5;11;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46092;Castielfabib;14;<5;0;5;0;<5;<5;0;<5;<5;10;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46093;Catadau;123;8;17;31;<5;27;36;7;20;8;81;7
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46094;Catarroja;1955;68;228;408;67;430;754;29;289;118;1388;131
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46095;Caudete de las Fuentes;30;<5;8;6;<5;5;7;<5;6;0;21;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46096;Cerdà;16;0;5;<5;<5;<5;<5;<5;<5;<5;7;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46097;Cofrentes;22;0;<5;6;0;<5;11;0;<5;<5;18;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46098;Corbera;148;9;15;34;10;35;45;<5;26;5;105;9
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46099;Cortes de Pallás;25;<5;0;8;<5;<5;10;<5;<5;<5;21;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46100;Cotes;8;0;<5;0;0;<5;5;0;0;0;8;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46101;Quart de les Valls;45;<5;<5;6;0;16;16;0;<5;<5;37;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46102;Quart de Poblet;1693;58;214;346;48;339;688;9;207;117;1273;87
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46103;Quartell;56;<5;6;6;<5;18;22;0;<5;7;43;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46104;Quatretonda;75;<5;9;10;<5;23;29;<5;10;<5;57;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46105;Cullera;1350;51;188;321;57;225;508;32;150;78;988;102
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46106;Chelva;127;5;25;29;5;21;42;8;11;9;90;9
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46107;Chella;153;<5;23;42;<5;28;54;6;13;17;107;10
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46108;Chera;37;5;13;9;0;<5;7;6;7;<5;20;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46109;Cheste;393;<5;60;80;19;100;130;24;49;29;254;37
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46110;Xirivella;1974;100;272;424;72;408;698;32;264;143;1335;200
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46111;Chiva;839;31;106;174;28;195;305;22;140;38;570;69
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46112;Chulilla;34;<5;<5;12;<5;6;11;<5;7;<5;21;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46113;Daimús;155;5;26;33;<5;26;61;<5;21;7;123;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46114;Domeño;39;<5;<5;<5;<5;11;18;<5;<5;<5;30;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46115;Dos Aguas;24;<5;<5;<5;<5;6;6;0;8;<5;15;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46116;Eliana, l';767;20;104;210;15;129;289;<5;103;28;612;22
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46117;Emperador;30;<5;<5;12;0;<5;10;<5;<5;<5;25;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46118;Enguera;276;10;32;62;8;42;122;11;40;19;190;16
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46119;Ènova, l';39;<5;6;6;0;10;16;<5;8;<5;26;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46120;Estivella;64;<5;10;16;0;7;30;0;8;0;52;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46121;Estubeny;<5;0;<5;0;0;0;<5;0;0;0;<5;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46122;Faura;140;<5;19;30;<5;31;55;<5;15;6;104;12
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46123;Favara;124;6;17;26;<5;23;48;<5;20;11;88;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46124;Fontanars dels Alforins;41;<5;6;6;0;7;18;<5;5;<5;24;6
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46125;Fortaleny;53;0;7;11;<5;11;20;<5;7;<5;42;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46126;Foios;355;11;33;91;11;78;131;9;59;20;252;15
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46127;Font d'En Carròs, la;221;10;24;49;6;72;60;<5;10;25;175;7
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46128;Font de la Figuera, la;107;<5;11;13;<5;23;55;<5;17;<5;82;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46129;Fuenterrobles;33;0;<5;7;<5;7;13;<5;<5;0;24;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46130;Gavarda;41;0;8;8;<5;11;12;<5;5;5;27;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46131;Gandia;5196;200;681;1133;175;1082;1925;121;386;340;4206;143
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46132;Genovés;124;8;13;15;<5;29;57;<5;21;10;89;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46133;Gestalgar;33;0;<5;7;<5;13;9;<5;6;<5;24;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46134;Gilet;168;<5;15;33;<5;36;77;<5;17;11;131;7
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46135;Godella;528;20;67;147;14;102;178;<5;52;41;423;9
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46136;Godelleta;188;6;22;53;6;26;75;7;37;12;117;15
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46137;Granja de la Costera, la;7;0;<5;0;<5;<5;<5;0;<5;0;6;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46138;Guadasséquies;20;<5;<5;<5;<5;7;5;<5;<5;0;12;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46139;Guadassuar;175;<5;23;43;<5;33;71;5;42;15;105;8
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46140;Guardamar de la Safor;26;<5;<5;9;0;<5;12;0;0;<5;24;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46141;Higueruelas;23;<5;<5;5;0;6;10;<5;<5;0;16;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46142;Jalance;28;0;7;5;<5;6;8;0;5;<5;19;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46143;Xeraco;214;11;23;53;7;52;68;7;10;17;175;5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46144;Jarafuel;30;<5;5;7;<5;5;10;<5;<5;0;26;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46145;Xàtiva;1888;70;245;390;67;393;723;60;221;116;1352;139
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46146;Xeresa;60;<5;14;12;<5;16;16;<5;<5;<5;53;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46147;Llíria;1709;57;254;362;63;375;598;41;181;145;1226;116
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46148;Loriguilla;128;7;15;23;6;29;48;5;11;7;95;10
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46149;Losa del Obispo;24;0;<5;5;0;5;10;<5;<5;<5;18;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46150;Llutxent;77;<5;9;21;0;18;27;<5;8;8;60;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46151;Llocnou d'En Fenollet;39;<5;6;7;<5;8;15;<5;0;<5;33;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46152;Llocnou de la Corona;10;0;0;<5;0;<5;5;0;<5;<5;8;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46153;Llocnou de Sant Jeroni;29;0;<5;6;0;6;13;<5;<5;<5;25;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46154;Llanera de Ranes;71;8;9;14;<5;13;25;<5;13;7;42;8
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46155;Llaurí;63;<5;9;23;<5;13;15;0;9;6;47;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46156;Llombai;98;<5;7;25;<5;24;35;11;13;<5;69;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46157;Llosa de Ranes, la;158;5;19;21;6;36;71;<5;15;12;115;14
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46158;Macastre;92;<5;7;26;6;22;29;0;13;<5;63;14
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46159;Manises;2320;98;284;491;97;497;853;32;284;133;1732;139
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46160;Manuel;138;5;17;28;<5;31;53;7;19;12;95;5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46161;Marines;92;<5;8;26;<5;21;33;<5;13;<5;74;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46162;Massalavés;108;<5;11;22;<5;33;35;5;14;<5;72;14
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46163;Massalfassar;118;<5;24;25;<5;22;43;<5;22;5;85;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46164;Massamagrell;960;39;122;216;28;177;378;20;131;73;685;51
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46165;Massanassa;607;21;74;120;23;132;237;<5;82;41;436;45
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46166;Meliana;588;21;78;133;12;117;227;9;68;35;442;34
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46167;Millares;42;0;<5;7;<5;7;23;<5;<5;<5;35;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46168;Miramar;153;8;32;30;<5;25;56;<5;13;5;129;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46169;Mislata;2757;70;362;565;80;579;1101;27;278;177;2024;251
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46170;Mogente/Moixent;247;7;30;42;8;53;107;15;49;7;168;8
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46171;Moncada;1141;46;151;256;45;196;447;16;139;101;807;78
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46172;Montserrat;572;16;64;149;14;127;202;16;86;52;405;13
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46173;Montaverner;106;<5;20;27;<5;14;41;<5;42;<5;52;5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46174;Montesa;57;<5;8;5;0;17;25;<5;5;<5;40;6
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46175;Montitxelvo/Montichelvo;14;0;5;<5;0;<5;<5;0;<5;<5;7;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46176;Montroy;209;5;26;58;5;47;68;6;40;20;138;5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46177;Museros;381;21;46;81;14;92;127;<5;59;28;271;21
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46178;Náquera;397;14;47;86;14;76;160;<5;49;29;312;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46179;Navarrés;164;<5;13;33;<5;49;63;6;25;9;118;6
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46180;Novelé/Novetlè;38;0;9;12;0;5;12;<5;6;<5;27;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46181;Oliva;1513;39;181;333;53;372;535;65;96;143;1160;49
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46182;Olocau;127;6;16;34;<5;23;44;<5;15;8;96;7
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46183;Olleria, l';473;12;49;96;18;94;204;15;117;18;292;31
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46184;Ontinyent;2406;62;296;486;76;473;1013;76;579;133;1423;195
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46185;Otos;21;0;<5;5;0;<5;8;0;<5;<5;16;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46186;Paiporta;1700;66;183;372;48;340;691;23;286;109;1218;64
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46187;Palma de Gandía;83;<5;13;19;<5;18;27;0;7;<5;71;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46188;Palmera;47;0;7;12;0;10;18;0;<5;<5;40;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46189;Palomar, el;27;0;6;<5;0;5;12;0;11;0;15;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46190;Paterna;4603;146;612;974;150;1059;1662;43;444;393;3581;142
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46191;Pedralba;192;6;17;59;<5;42;64;11;28;17;125;11
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46192;Petrés;54;<5;<5;14;<5;13;21;0;5;5;43;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46193;Picanya;610;26;84;128;18;120;234;7;105;27;449;22
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46194;Picassent;1340;49;174;298;30;293;496;32;222;72;904;110
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46195;Piles;136;6;16;34;<5;38;40;10;8;5;109;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46196;Pinet;8;0;<5;<5;0;0;<5;<5;0;0;7;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46197;Polinyà de Xúquer;116;9;11;27;6;28;35;<5;14;11;82;6
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46198;Potríes;53;<5;7;11;5;13;14;<5;<5;<5;43;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46199;Pobla de Farnals, la;441;12;51;99;9;99;171;6;50;33;334;18
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46200;Pobla del Duc, la;46;<5;8;12;<5;7;16;<5;7;<5;33;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46201;Puebla de San Miguel;<5;0;<5;0;0;0;0;0;<5;0;<5;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46202;Pobla de Vallbona, la;1397;55;177;282;48;293;542;20;192;107;1018;60
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46203;Pobla Llarga, la;199;8;30;35;9;51;66;<5;25;8;138;26
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46204;Puig de Santa Maria, el;446;16;54;123;12;71;170;6;50;28;346;16
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46205;Puçol;961;33;119;172;29;215;393;14;109;63;723;52
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46206;Quesa;50;<5;10;16;0;8;14;<5;6;<5;37;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46207;Rafelbunyol;482;20;65;88;16;107;186;8;72;22;361;19
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46208;Rafelcofer;62;<5;7;12;<5;18;23;<5;5;6;49;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46209;Rafelguaraf;68;<5;12;20;<5;12;21;5;14;6;42;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46210;Ráfol de Salem;20;<5;<5;<5;0;<5;10;0;6;<5;12;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46211;Real de Gandía;122;5;17;32;<5;27;38;<5;15;7;98;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46212;Real;137;<5;16;30;<5;37;51;11;31;9;83;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46213;Requena;1024;29;131;162;40;229;433;120;141;55;653;55
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46214;Riba-roja de Túria;1255;35;148;268;37;267;500;21;156;92;940;46
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46215;Riola;83;5;7;16;<5;19;35;<5;11;<5;58;7
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46216;Rocafort;263;8;32;63;9;43;108;0;23;12;227;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46217;Rotglà i Corberà;59;<5;13;8;<5;9;22;0;5;<5;44;6
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46218;Rótova;45;<5;5;12;<5;8;13;0;12;<5;29;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46219;Rugat;<5;0;0;<5;0;<5;0;0;<5;<5;<5;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46220;Sagunto/Sagunt;4379;197;599;893;166;1072;1452;92;441;304;3076;466
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46221;Salem;14;0;<5;<5;0;0;8;0;<5;0;10;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46222;Sant Joanet;20;0;6;6;<5;<5;<5;<5;<5;<5;13;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46223;Sedaví;695;25;78;161;13;121;297;9;101;39;506;40
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46224;Segart;15;0;<5;6;0;<5;5;0;<5;<5;13;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46225;Sellent;28;<5;<5;6;<5;7;11;0;<5;<5;24;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46226;Sempere;<5;0;0;<5;0;0;<5;0;<5;0;<5;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46227;Senyera;33;<5;5;7;<5;10;8;0;5;<5;21;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46228;Serra;207;5;27;62;<5;44;66;6;27;16;157;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46229;Siete Aguas;56;0;5;16;<5;10;22;0;10;<5;41;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46230;Silla;1350;63;177;283;41;299;487;25;209;64;923;129
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46231;Simat de la Valldigna;118;<5;15;23;6;28;43;7;5;<5;97;6
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46232;Sinarcas;59;<5;10;13;<5;13;17;14;9;<5;32;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46233;Sollana;248;11;32;55;5;63;82;8;42;11;167;20
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46234;Sot de Chera;26;<5;6;<5;<5;8;7;<5;0;<5;22;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46235;Sueca;1559;54;200;349;42;326;588;34;247;117;1054;107
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46236;Sumacàrcer;44;<5;<5;14;<5;12;11;<5;<5;<5;35;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46237;Tavernes Blanques;508;22;68;108;15;92;203;5;83;37;343;40
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46238;Tavernes de la Valldigna;839;23;103;153;32;223;305;32;79;46;625;57
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46239;Teresa de Cofrentes;19;<5;<5;<5;0;<5;8;<5;<5;<5;13;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46240;Terrateig;12;<5;<5;<5;<5;<5;5;0;<5;<5;9;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46241;Titaguas;19;0;<5;<5;0;<5;8;<5;5;<5;10;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46242;Torrebaja;20;<5;<5;7;0;5;5;5;<5;<5;11;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46243;Torrella;6;0;<5;<5;0;<5;0;0;0;0;6;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46244;Torrent;6323;258;807;1259;244;1445;2310;176;1094;506;4193;354
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46245;Torres Torres;44;<5;5;13;<5;10;13;<5;6;<5;30;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46246;Tous;48;0;6;10;<5;6;25;<5;<5;<5;41;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46247;Tuéjar;71;0;<5;23;<5;16;28;6;6;5;51;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46248;Turís;353;13;51;82;7;79;121;31;47;32;223;20
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46249;Utiel;559;14;64;104;24;118;235;67;94;24;345;29
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46250;Valencia;46112;1346;6529;10626;1253;9798;16560;594;3935;2774;35977;2832
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46251;Vallada;146;7;18;30;<5;22;67;<5;20;<5;114;6
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46252;Vallanca;5;0;0;<5;0;0;<5;0;<5;0;<5;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46253;Vallés;6;<5;0;0;0;0;<5;0;<5;0;5;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46254;Venta del Moro;36;<5;<5;6;<5;11;14;<5;5;0;25;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46255;Villalonga;232;5;32;67;8;51;69;<5;28;14;182;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46256;Vilamarxant;741;23;106;164;29;172;247;12;110;57;527;35
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46257;Castelló;267;10;35;58;9;59;96;15;29;16;191;16
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46258;Villar del Arzobispo;186;6;16;47;9;40;68;12;29;7;131;7
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46259;Villargordo del Cabriel;24;<5;<5;<5;<5;10;6;<5;<5;0;18;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46260;Vinalesa;144;7;17;34;<5;34;51;<5;19;8;101;13
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46261;Yátova;116;8;19;28;<5;28;32;<5;24;12;71;5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46262;Yesa, La;6;0;0;<5;<5;<5;<5;0;<5;0;5;0
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46263;Zarra;21;<5;<5;9;0;<5;5;<5;<5;<5;15;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46902;Gátova;44;<5;7;18;<5;<5;15;0;<5;7;32;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46903;San Antonio de Benagéber;356;8;43;82;<5;63;156;<5;43;20;289;<5
+202502;Febrero de 2025;10;Comunitat Valenciana;46;Valencia/Valéncia;46904;Benicull de Xúquer;60;<5;9;15;<5;14;17;<5;8;8;42;<5

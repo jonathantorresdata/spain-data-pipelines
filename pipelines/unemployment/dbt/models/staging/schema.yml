@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: stg_registered_unemployment
+    description: "Registered unemployment as published by the SEPE. Grain: one municipality and month."
+    columns:
+      - name: month_code
+        data_tests: [not_null]
+      - name: municipality_code
+        data_tests: [not_null]
+      - name: total_unemployed_raw
+        data_tests: [not_null]

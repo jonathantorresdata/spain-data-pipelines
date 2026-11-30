@@ -1,0 +1,16 @@
+name: unemployment
+version: "1.0.0"
+config-version: 2
+profile: unemployment
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+target-path: "target"
+vars:
+  bronze_dir: "{{ env_var('BRONZE_DIR') }}"
+models:
+  unemployment:
+    staging: { +materialized: view, +schema: staging }
+    silver: { +materialized: table, +schema: silver }
+    gold: { +materialized: table, +schema: gold }
