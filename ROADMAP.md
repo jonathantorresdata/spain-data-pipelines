@@ -5,7 +5,7 @@ Sources are public Spanish open data that need no API key.
 
 | # | Pipeline | Source | Question | Status |
 |---|---|---|---|---|
-| 1 | `unemployment` | SEPE — registered unemployment by municipality, monthly CSV | Where does unemployment fall fastest, and which sectors drive it? | stage 0/5 |
+| 1 | `unemployment` | SEPE — registered unemployment by municipality, monthly CSV | Where does unemployment fall fastest, and which sectors drive it? | stage 1/5 |
 | 2 | `hotel_occupancy` | INE table 2074 — hotel travellers and overnight stays | How seasonal is tourism in each region, and is the season getting longer? | planned |
 | 3 | `housing_sales` | INE table 6150 — housing transactions | Where are home sales growing, new vs second-hand? | planned |
 | 4 | `rail_punctuality` | Renfe open data — punctuality commitment | Which services meet their punctuality commitment? | planned |
@@ -16,3 +16,4 @@ Sources are public Spanish open data that need no API key.
 
 | Date | Pipeline | Stage | Summary |
 |---|---|---|---|
+| 2026-11-30 | unemployment | 1 | Yearly SEPE files to bronze (2019-2026, 756,372 rows, 8,135 municipalities); idempotent extract, staging model, CI fixture |
