@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: slv_unemployment_monthly
+    description: >
+      Registered unemployment, cleaned. Grain: one municipality and month. Counts are integers;
+      values censored by the SEPE ('<5') are NULL and flagged in the matching `_is_censored`
+      column, never dropped or replaced by zero. The total has bounds (`total_unemployed_min`,
+      `total_unemployed_max`) so censored rows can still be summed honestly.
+    columns:
+      - name: municipality_month_key
+        description: "Surrogate key: municipality_code and month_code. Unique per row."
+        data_tests: [unique, not_null]
+      - name: municipality_code
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('slv_municipalities')
+                field: municipality_code
+      - name: month_start
+        description: "First day of the month the figure refers to."
+        data_tests: [not_null]
+      - name: province_code
+        data_tests: [not_null]
+      - name: total_unemployed
+        description: "People registered as unemployed. NULL when censored."
+      - name: total_unemployed_is_censored
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [true, false]
+      - name: has_censored_value
+        description: "True if any of the 12 counts in the row is censored."
+        data_tests: [not_null]
+      - name: total_unemployed_min
+        data_tests: [not_null]
+      - name: total_unemployed_max
+        data_tests: [not_null]
+
+  - name: slv_municipalities
+    description: >
+      Municipality reference data. Grain: one municipality. Name and territory are taken
+      from the latest month in which the municipality appears.
+    columns:
+      - name: municipality_code
+        data_tests: [unique, not_null]
+      - name: municipality_name
+        data_tests: [not_null]
+      - name: province_code
+        data_tests: [not_null]
+      - name: region_code
+        data_tests: [not_null]
+      - name: was_renamed
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [true, false]
