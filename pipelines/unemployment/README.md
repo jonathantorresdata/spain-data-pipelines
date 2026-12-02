@@ -10,6 +10,7 @@ age groups drive it?
 | Coverage | January 2019 → latest published month, 8,135 municipalities |
 | Grain (staging, silver) | one municipality and month |
 | Grain (municipality reference) | one municipality |
+| Grain (gold facts) | municipality and month; municipality, month and segment |
 
 ## Pipeline
 
@@ -22,9 +23,12 @@ SEPE yearly CSV ──► extract.py ──► bronze/year=YYYY/registered_unemp
                          ▼
                     dbt silver:  slv_unemployment_monthly (typed, flagged, deduplicated)
                                  slv_municipalities (one row per municipality)
+                         ▼
+                    dbt gold:    dim_date, dim_municipality, dim_segment
+                                 fct_unemployment_monthly, fct_unemployment_segment
 ```
 
-Status: stage 2 of 5 (silver). Gold, cloud and findings follow.
+Status: stage 3 of 5 (gold). Cloud and delivery follow.
 
 ## Run
 
@@ -54,8 +58,45 @@ Profiled on the full 2019-2026 extract (756,372 rows, 93 months, 8,135 municipal
 | 71 of 93 months have fewer than 8,135 rows (municipalities that did not exist yet or had no data). | Not an error: no rows are invented. The relationship test guarantees every fact row has a municipality. |
 | Municipality code prefix always equals the province code. | Singular test `assert_province_matches_municipality_prefix`. |
 
+## Gold: star schema
+
+| Model | Grain (one row is...) | Rows |
+|---|---|---|
+| `dim_date` | a calendar month | 94 |
+| `dim_municipality` | a municipality | 8,135 |
+| `dim_segment` | a population segment (6 sex/age groups, 5 sectors) | 11 |
+| `fct_unemployment_monthly` | a municipality and month | 756,372 |
+| `fct_unemployment_segment` | a municipality, month and segment | 8,320,092 |
+
+Design decisions:
+
+- Two facts at two grains: the monthly total is the common case; the segment fact is the
+  unpivoted version so any segment can be sliced with one join. `segment_type` separates the
+  sex/age breakdown from the sector breakdown: both add up to the same total, so adding them
+  together would double count.
+- Censoring is preserved: the monthly fact exposes `total_unemployed_min`, `_max` and a
+  midpoint `total_unemployed_estimate`; the segment fact keeps `unemployed = NULL` plus `is_censored`.
+- `assert_gold_joins_do_not_inflate_rows` joins each fact to all of its dimensions and checks the
+  row count equals the fact and matches silver (and 11 x silver for the segment fact).
+- `assert_segment_totals_match_monthly` checks that the segments of each type add up to the
+  monthly total on uncensored rows.
+
+### Business questions (`dbt/analyses`)
+
+Run on the 2019-2026 extract, comparing October 2026 with October 2025.
+
+1. **Provinces with the largest fall** (`01_provinces_fastest_fall.sql`): Jaén (-13.1%),
+   Córdoba (-12.9%), Cádiz (-12.8%), Huelva (-11.9%) and Málaga (-10.1%), all in Andalusia.
+   National total (midpoint estimate): 2,444,131 → 2,423,002.
+2. **Sectors** (`02_sectors_drive_the_change.sql`): services fell by 44,027 (-2.5%), construction
+   by 9,087 (-5.4%), industry by 5,628 and agriculture by 5,249 (-7.3%), while people with no previous job
+   rose by 42,298 (+18.6%). Censored cells (about 1,900-2,600 per sector in the latest month)
+   are excluded from these sums, so they are indicative.
+3. **Sex and age** (`03_sex_and_age_trend.sql`): women aged 45 and over went from 31.4% to 34.7%
+   of the unemployed in five years; women 25-44 fell from 23.9% to 21.5%.
+
 ## Tests
 
-`dbt build` runs 25 data tests on the silver layer: `unique`, `not_null`, `accepted_values`,
-`relationships` and four singular tests in `dbt/tests`. The same build runs in CI on the
+`dbt build` runs 55 data tests on silver and gold (63 nodes in total): `unique`, `not_null`, `accepted_values`,
+`relationships` and six singular tests in `dbt/tests`. The same build runs in CI on the
 committed fixture.
