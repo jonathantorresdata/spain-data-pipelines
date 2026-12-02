@@ -1,0 +1,19 @@
+-- One row = one calendar month present in the data (continuous from first to last month).
+with bounds as (
+    select min(month_start) as first_month, max(month_start) as last_month
+    from {{ ref('slv_unemployment_monthly') }}
+),
+
+months as (
+    select unnest(generate_series(first_month, last_month, interval 1 month))::date as month_start
+    from bounds
+)
+
+select
+    month_start,
+    year(month_start)                           as year,
+    month(month_start)                          as month_number,
+    quarter(month_start)                        as quarter,
+    strftime(month_start, '%Y-%m')              as year_month,
+    month_start = (select last_month from bounds) as is_latest_month
+from months

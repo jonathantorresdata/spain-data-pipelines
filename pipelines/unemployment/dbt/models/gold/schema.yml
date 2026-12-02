@@ -1,0 +1,94 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: "Grain: one calendar month, continuous from the first to the last month in the data."
+    columns:
+      - name: month_start
+        data_tests: [unique, not_null]
+      - name: month_number
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+      - name: is_latest_month
+        data_tests: [not_null]
+
+  - name: dim_municipality
+    description: "Grain: one municipality. Includes province and region as attributes."
+    columns:
+      - name: municipality_code
+        data_tests: [unique, not_null]
+      - name: municipality_name
+        data_tests: [not_null]
+      - name: province_code
+        data_tests: [not_null]
+
+  - name: dim_segment
+    description: >
+      Grain: one population segment (sex and age group, or economic sector). The two
+      segment types are separate breakdowns of the same total and must not be added together.
+    columns:
+      - name: segment_key
+        data_tests: [unique, not_null]
+      - name: segment_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['sex_age', 'sector']
+
+  - name: fct_unemployment_monthly
+    description: >
+      Grain: one municipality and month. Total registered unemployed, with min/max bounds
+      for months where the SEPE hid the value ('<5').
+    columns:
+      - name: municipality_month_key
+        data_tests: [unique, not_null]
+      - name: municipality_code
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_municipality')
+                field: municipality_code
+      - name: month_start
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: month_start
+      - name: total_unemployed_min
+        data_tests: [not_null]
+
+  - name: fct_unemployment_segment
+    description: >
+      Grain: one municipality, month and segment. NULL `unemployed` with `is_censored = true`
+      means the SEPE published '<5'.
+    columns:
+      - name: segment_fact_key
+        data_tests: [unique, not_null]
+      - name: municipality_code
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_municipality')
+                field: municipality_code
+      - name: month_start
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: month_start
+      - name: segment_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_segment')
+                field: segment_key
+      - name: is_censored
+        data_tests: [not_null]
