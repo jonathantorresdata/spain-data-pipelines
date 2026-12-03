@@ -17,3 +17,11 @@ output "data_factory_id" {
 output "data_factory_linked_service" {
   value = azurerm_data_factory_linked_service_azure_databricks.main.name
 }
+
+output "data_factory_name" {
+  value = azurerm_data_factory.main.name
+}
+
+output "lake_storage_account_name" {
+  value = azurerm_storage_account.lake.name
+}
