@@ -28,7 +28,7 @@ SEPE yearly CSV ──► extract.py ──► bronze/year=YYYY/registered_unemp
                                  fct_unemployment_monthly, fct_unemployment_segment
 ```
 
-Status: stage 3 of 5 (gold). Cloud and delivery follow.
+Status: stage 4 of 5 (cloud). Delivery follows.
 
 ## Run
 
@@ -94,6 +94,22 @@ Run on the 2019-2026 extract, comparing October 2026 with October 2025.
    are excluded from these sums, so they are indicative.
 3. **Sex and age** (`03_sex_and_age_trend.sql`): women aged 45 and over went from 31.4% to 34.7%
    of the unemployed in five years; women 25-44 fell from 23.9% to 21.5%.
+
+## Cloud (Azure, Terraform)
+
+[`infra/main.tf`](infra/main.tf) calls the shared module
+[`infra/modules/azure-data-platform`](../../infra/modules/azure-data-platform) and adds a Data Factory
+pipeline that runs the pipeline notebook on a job cluster, triggered monthly (day 6, 06:00 UTC).
+
+```
+Data Factory (monthly trigger, 2 retries)
+   └─> Databricks job cluster ──> extract.py ──> ADLS bronze
+                                  dbt build  ──> silver ──> gold
+          (managed identity + RBAC, no keys)
+```
+
+Design and alternatives: [ADR 0001](docs/adr/0001-cloud-design.md). CI validates the configuration on every
+push; it is deployed only on purpose (`terraform apply`) and removed with `terraform destroy`.
 
 ## Tests
 
