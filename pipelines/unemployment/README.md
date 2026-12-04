@@ -3,6 +3,35 @@
 **Question:** where does registered unemployment fall fastest in Spain, and which sectors and
 age groups drive it?
 
+## In 30 seconds
+
+- 756,372 municipality-months (8,135 municipalities, January 2019 to October 2026) loaded from
+  SEPE open data, cleaned and modelled into a star schema with dbt on DuckDB.
+- Registered unemployment fell from a peak of 4,008,789 (February 2021) to 2,423,002 (October 2026).
+- The 12-month fall is led by Andalusian provinces: Jaén -13.1%, Córdoba -12.9%, Cádiz -12.8%.
+- 63 dbt nodes (55 data tests), pytest and `terraform validate` run on every push.
+
+## Findings
+
+Comparing October 2026 with October 2025 (national totals use the midpoint of censored values).
+
+| Finding | Number |
+|---|---|
+| National registered unemployment | 2,444,131 → 2,423,002 |
+| Largest provincial falls | Jaén -13.1%, Córdoba -12.9%, Cádiz -12.8%, Huelva -11.9%, Málaga -10.1% |
+| Services | -44,027 (-2.5%) |
+| Construction | -9,087 (-5.4%) |
+| Agriculture | -5,249 (-7.3%) |
+| People with no previous job | +42,298 (+18.6%) |
+| Women aged 45 and over, share of the unemployed, October 2021 → October 2026 | 31.4% → 34.7% |
+
+Seasonality matters when reading any monthly change: in 2026 the total went from 2,292,407
+in June to 2,423,002 in October (+130,595) with no change in trend, which is why every
+comparison uses the same month of different years.
+
+**Question:** where does registered unemployment fall fastest in Spain, and which sectors and
+age groups drive it?
+
 | | |
 |---|---|
 | Source | SEPE (Spanish Public Employment Service), *Paro registrado por municipios*, one CSV per year |
@@ -12,7 +41,7 @@ age groups drive it?
 | Grain (municipality reference) | one municipality |
 | Grain (gold facts) | municipality and month; municipality, month and segment |
 
-## Pipeline
+## Architecture
 
 ```
 SEPE yearly CSV ──► extract.py ──► bronze/year=YYYY/registered_unemployment.csv
@@ -27,8 +56,6 @@ SEPE yearly CSV ──► extract.py ──► bronze/year=YYYY/registered_unemp
                     dbt gold:    dim_date, dim_municipality, dim_segment
                                  fct_unemployment_monthly, fct_unemployment_segment
 ```
-
-Status: stage 4 of 5 (cloud). Delivery follows.
 
 ## Run
 
@@ -113,6 +140,19 @@ push; it is deployed only on purpose (`terraform apply`) and removed with `terra
 
 ## Tests
 
-`dbt build` runs 55 data tests on silver and gold (63 nodes in total): `unique`, `not_null`, `accepted_values`,
-`relationships` and six singular tests in `dbt/tests`. The same build runs in CI on the
-committed fixture.
+`dbt build` runs 55 data tests on silver and gold (63 nodes in total): `unique`, `not_null`,
+`accepted_values`, `relationships` and six singular tests in `dbt/tests`. A failing test stops
+the run with exit code 1, so bad data never reaches gold. pytest covers the extract with no
+network access, and `terraform validate` checks the infrastructure. The same
+`scripts/check_all.sh` runs locally and in GitHub Actions, on a small committed fixture.
+
+## Decisions
+
+- [ADR 0001](docs/adr/0001-cloud-design.md): cloud design and cost controls.
+- [ADR 0002](docs/adr/0002-censored-values-as-null-with-flags.md): censored values become NULL with flags.
+- [ADR 0003](docs/adr/0003-star-schema-two-grains.md): star schema with two fact tables.
+
+## Limits
+
+- Municipality-level figures are affected by censoring (values below 5 since 2022); use the flags.
+- Registered unemployment is an administrative count, not the survey-based unemployment rate.
