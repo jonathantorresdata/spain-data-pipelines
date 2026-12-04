@@ -5,8 +5,8 @@ Sources are public Spanish open data that need no API key.
 
 | # | Pipeline | Source | Question | Status |
 |---|---|---|---|---|
-| 1 | `unemployment` | SEPE — registered unemployment by municipality, monthly CSV | Where does unemployment fall fastest, and which sectors drive it? | stage 4/5 |
-| 2 | `hotel_occupancy` | INE table 2074 — hotel travellers and overnight stays | How seasonal is tourism in each region, and is the season getting longer? | planned |
+| 1 | `unemployment` | SEPE — registered unemployment by municipality, monthly CSV | Where does unemployment fall fastest, and which sectors drive it? | done |
+| 2 | `hotel_occupancy` | INE table 2074 — hotel travellers and overnight stays | How seasonal is tourism in each region, and is the season getting longer? | stage 0/5 |
 | 3 | `housing_sales` | INE table 6150 — housing transactions | Where are home sales growing, new vs second-hand? | planned |
 | 4 | `rail_punctuality` | Renfe open data — punctuality commitment | Which services meet their punctuality commitment? | planned |
 | 5 | `climate_capitals` | Open-Meteo archive — daily weather for provincial capitals | Which capitals warm fastest since 2000? | planned |
@@ -20,3 +20,4 @@ Sources are public Spanish open data that need no API key.
 | 2026-12-01 | unemployment | 2 | Silver layer: 756,372 municipality-months typed and flagged, 89,854 censored totals kept as NULL with bounds, 8 renamed municipalities resolved; 25 dbt tests |
 | 2026-12-02 | unemployment | 3 | Gold star schema: 3 dimensions and 2 facts (756,372 monthly rows, 8,320,092 segment rows), join-inflation test, 3 analyses (Andalusian provinces lead the 12-month fall, Jaén -13.1%); 63 dbt nodes pass |
 | 2026-12-03 | unemployment | 4 | Azure deployment with Terraform: shared module + Data Factory pipeline on a job cluster, monthly trigger with retries; ADR 0001 on cloud design; `terraform validate` in CI |
+| 2026-12-04 | unemployment | 5 | Delivery: full README with findings (national total 2,444,131 → 2,423,002; Jaén -13.1%), ADRs 0002 (censored values) and 0003 (star schema), root README updated; pipeline closed |

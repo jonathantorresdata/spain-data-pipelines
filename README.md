@@ -13,7 +13,7 @@ way a data team scales from one pipeline to many.
 
 | Pipeline | Source | Question | Status |
 |---|---|---|---|
-| [unemployment](pipelines/unemployment) | SEPE | Where does unemployment fall fastest, and which sectors drive it? | in progress |
+| [unemployment](pipelines/unemployment) | SEPE | Where does unemployment fall fastest, and which sectors drive it? | delivered |
 
 Planned pipelines and the progress log: [ROADMAP.md](ROADMAP.md).
 
