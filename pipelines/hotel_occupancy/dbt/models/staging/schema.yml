@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_hotel_occupancy
+    description: >
+      Hotel travellers and overnight stays as published by the INE (table 2074).
+      Grain: one series (territory, measure, residence) and month.
+    columns:
+      - name: territory_total
+        data_tests: [not_null]
+      - name: measure_label
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["Viajero", "Pernoctaciones"]
+      - name: period_code
+        data_tests: [not_null]
+      - name: month_start
+        data_tests: [not_null]
+      - name: value_raw
+        data_tests: [not_null]
