@@ -1,0 +1,78 @@
+version: 2
+
+models:
+  - name: slv_hotel_occupancy_monthly
+    description: >
+      Hotel travellers and overnight stays, cleaned. Grain: one territory, measure, residence
+      group and month. Values are integers; missing values ('.' and '""' in the source) are
+      NULL and flagged in `is_missing`, never dropped or set to zero. Rows keep the figure as
+      published even when the INE totals disagree with their parts (`has_inconsistent_total`).
+    columns:
+      - name: observation_key
+        description: "Surrogate key: territory, measure, residence and month. Unique per row."
+        data_tests: [unique, not_null]
+      - name: territory_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('slv_territories')
+                field: territory_key
+      - name: measure
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["travellers", "overnight_stays"]
+      - name: residence
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["total", "resident_spain", "resident_abroad"]
+      - name: month_start
+        description: "First day of the month the figure refers to."
+        data_tests: [not_null]
+      - name: value
+        description: "Travellers or overnight stays. NULL when the source marks it missing."
+      - name: is_missing
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [true, false]
+      - name: missing_marker
+        description: "The marker the source used for a missing value: '.' or '\"\"'."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [".", '""']
+      - name: parts_gap
+        description: "Total minus (residents in Spain + residents abroad). Only on total rows."
+      - name: has_inconsistent_total
+        description: "True when the gap between a total and its parts is larger than rounding (3)."
+        data_tests: [not_null]
+
+  - name: slv_territories
+    description: >
+      Territory reference data. Grain: one territory (Spain, an autonomous community or a
+      province), identified by level and code. Single-province regions appear at both levels.
+    columns:
+      - name: territory_key
+        data_tests: [unique, not_null]
+      - name: territory_level
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["national", "region", "province"]
+      - name: territory_code
+        data_tests: [not_null]
+      - name: territory_name
+        data_tests: [not_null]
+      - name: is_single_province_region
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [true, false]
