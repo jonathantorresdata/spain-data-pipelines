@@ -1,0 +1,107 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: "Grain: one calendar month, continuous from the first to the last month in the data."
+    columns:
+      - name: month_start
+        data_tests: [unique, not_null]
+      - name: month_number
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+      - name: is_covid_period
+        data_tests: [not_null]
+      - name: is_latest_month
+        data_tests: [not_null]
+
+  - name: dim_territory
+    description: >
+      Grain: one territory (Spain, an autonomous community or a province). Only provinces are
+      additive (`is_additive_level`): regions and Spain are already sums of provinces.
+    columns:
+      - name: territory_key
+        data_tests: [unique, not_null]
+      - name: territory_level
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["national", "region", "province"]
+      - name: territory_name
+        data_tests: [not_null]
+      - name: is_additive_level
+        data_tests: [not_null]
+
+  - name: dim_residence
+    description: "Grain: one residence group of the traveller (total, residents in Spain, residents abroad)."
+    columns:
+      - name: residence
+        data_tests:
+          - unique
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["total", "resident_spain", "resident_abroad"]
+
+  - name: fct_hotel_monthly
+    description: >
+      Grain: one territory, residence group and month. Travellers and overnight stays as
+      columns; missing values stay NULL and are flagged per measure.
+    columns:
+      - name: hotel_month_key
+        data_tests: [unique, not_null]
+      - name: territory_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_territory')
+                field: territory_key
+      - name: residence
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_residence')
+                field: residence
+      - name: month_start
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: month_start
+      - name: travellers_is_missing
+        data_tests: [not_null]
+      - name: overnight_stays_is_missing
+        data_tests: [not_null]
+      - name: avg_stay_nights
+        description: "Overnight stays per traveller. NULL when a measure is missing or travellers are zero."
+
+  - name: fct_seasonality_yearly
+    description: >
+      Grain: one territory and calendar year, residence group "total". Seasonality measured on
+      overnight stays: peak month vs average month, share of the year in the busiest month, and
+      number of months at 120% of the monthly average or more. Compare only complete years.
+    columns:
+      - name: territory_year_key
+        data_tests: [unique, not_null]
+      - name: territory_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_territory')
+                field: territory_key
+      - name: year
+        data_tests: [not_null]
+      - name: months_reported
+      - name: is_complete_year
+        data_tests: [not_null]
+      - name: peak_month_number
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
