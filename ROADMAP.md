@@ -6,7 +6,7 @@ Sources are public Spanish open data that need no API key.
 | # | Pipeline | Source | Question | Status |
 |---|---|---|---|---|
 | 1 | `unemployment` | SEPE — registered unemployment by municipality, monthly CSV | Where does unemployment fall fastest, and which sectors drive it? | done |
-| 2 | `hotel_occupancy` | INE table 2074 — hotel travellers and overnight stays | How seasonal is tourism in each region, and is the season getting longer? | stage 2/5 |
+| 2 | `hotel_occupancy` | INE table 2074 — hotel travellers and overnight stays | How seasonal is tourism in each region, and is the season getting longer? | stage 3/5 |
 | 3 | `housing_sales` | INE table 6150 — housing transactions | Where are home sales growing, new vs second-hand? | planned |
 | 4 | `rail_punctuality` | Renfe open data — punctuality commitment | Which services meet their punctuality commitment? | planned |
 | 5 | `climate_capitals` | Open-Meteo archive — daily weather for provincial capitals | Which capitals warm fastest since 2000? | planned |
@@ -23,3 +23,4 @@ Sources are public Spanish open data that need no API key.
 | 2026-12-04 | unemployment | 5 | Delivery: full README with findings (national total 2,444,131 → 2,423,002; Jaén -13.1%), ADRs 0002 (censored values) and 0003 (star schema), root README updated; pipeline closed |
 | 2026-12-07 | hotel_occupancy | 1 | INE table 2074 split into one bronze file per year (1999-2026, 140,280 rows, 420 series); idempotent extract, staging model, CI fixture |
 | 2026-12-08 | hotel_occupancy | 2 | Silver layer: 140,280 series-months typed, 85 missing values flagged as NULL (COVID closures in 2020), 70 territories keyed by level and code, 24 inconsistent source totals flagged; 35 dbt nodes pass |
+| 2026-12-09 | hotel_occupancy | 3 | Gold star schema: 3 dimensions and 2 facts (70,140 monthly rows, 1,960 territory-years), join-inflation and silver reconciliation tests, 3 analyses (Cantabria most seasonal at 20.3% of stays in the peak month, Balears 91.8% of stays from abroad); 74 dbt nodes pass |

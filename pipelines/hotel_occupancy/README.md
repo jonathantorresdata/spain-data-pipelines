@@ -12,7 +12,7 @@
 
 ## Status
 
-Stage 2 of 5: extract and bronze, staging and silver models. Gold, cloud and delivery follow.
+Stage 3 of 5: extract and bronze, staging, silver and gold models. Cloud and delivery follow.
 
 ## Notes on the source
 
@@ -40,6 +40,45 @@ every issue is flagged in a column and covered by a test.
 | 24 total rows differ by far more (up to 641,196): Madrid travellers and Cantabria overnight stays in January of 1999-2011 (except 2007), where the province total does not match its own parts or the region | Flagged `has_inconsistent_total = true`, kept as published. A test fails if a new inconsistency appears from 2012. |
 | Overnight stays below travellers once: Ceuta, residents abroad, January 2021 (109 travellers, 101 stays) | The rule "stays >= travellers" is tested from 1,000 travellers upward; below that, month-end stays make it unreliable. |
 | Provinces should add up to their region | Tested for multi-province regions with a tolerance of 5, skipping months where a province is missing. |
+
+## Gold layer (star schema)
+
+| Model | Grain | Rows (full data) |
+|---|---|---|
+| `dim_date` | one calendar month, continuous 1999-01 → 2026-10 | 334 |
+| `dim_territory` | one territory (Spain, region or province); `is_additive_level` marks provinces | 70 |
+| `dim_residence` | one residence group (total, residents in Spain, residents abroad) | 3 |
+| `fct_hotel_monthly` | one territory, residence group and month: travellers and overnight stays as columns, per-measure missing flags, average stay | 70,140 |
+| `fct_seasonality_yearly` | one territory and year (residence total): peak-to-average ratio, peak-month share, high-season months | 1,960 (1,883 complete years) |
+
+Decisions:
+
+- Silver has one row per measure, gold has one row per territory, residence and month, so the
+  fact has exactly half the silver rows (70,140 vs 140,280). A singular test proves that joining
+  the facts to every dimension keeps the fact row count and that this 2:1 relation holds.
+- A second test reconciles gold with silver: the sums of travellers and overnight stays match.
+- Only provinces are additive. Regions and Spain are sums of provinces, and 7 single-province
+  regions exist at both levels, so analyses filter on one level (regions here).
+- Seasonality is computed on overnight stays. A high-season month is a month with at least 120%
+  of the year's monthly average. Only years with 12 reported months are compared, and COVID
+  years (2020-2021) are left out of trend comparisons.
+
+## Business questions (`dbt/analyses`)
+
+Run on the full data (1999 → October 2026), regions only:
+
+1. **How seasonal is each region?** Mean of 2012-2019: Cantabria has the sharpest season
+   (busiest month = 20.3% of the year's overnight stays, 2.44x the average month), then Asturias
+   (19.9%) and Balears (19.1%). Madrid is the flattest (9.6%, 1.15x), then Canarias (10.0%) and
+   Castilla-La Mancha (10.4%). August is the typical peak month in 18 of 19 regions; Madrid peaks in October.
+2. **Is the season getting longer?** Comparing high-season months in 2012-2019 and 2022-2025,
+   most regions move by less than one month: Ceuta +0.88, Melilla and Castilla-La Mancha +0.63,
+   Balears 5.5 → 6.0. Castilla y León falls by 0.63 and Extremadura by 0.38. There is no
+   broad lengthening of the season in this measure.
+3. **Who depends on visitors from abroad?** In 2025, residents abroad generate 91.8% of the
+   overnight stays in Balears and 87.2% in Canarias, against 17.0% in Castilla-La Mancha.
+   Average stay is longest in Canarias (6.44 nights) and Balears (5.09) and shortest in
+   Castilla y León (1.67).
 
 ## Run
 
