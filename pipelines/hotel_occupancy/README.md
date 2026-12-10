@@ -12,7 +12,7 @@
 
 ## Status
 
-Stage 3 of 5: extract and bronze, staging, silver and gold models. Cloud and delivery follow.
+Stage 4 of 5: extract and bronze, staging, silver and gold models, and the Azure deployment (`infra/`, ADR 0001). Delivery follows.
 
 ## Notes on the source
 
