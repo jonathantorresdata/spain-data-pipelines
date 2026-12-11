@@ -2,6 +2,31 @@
 
 **Question:** how seasonal is tourism in each region, and is the season getting longer?
 
+## In 30 seconds
+
+- 140,280 series-months (420 series, 70 territories, January 1999 to October 2026) from INE table 2074,
+  cleaned and modelled into a star schema with dbt on DuckDB.
+- Cantabria has the sharpest season: its busiest month holds 20.3% of the year's overnight stays
+  (2012-2019 mean). Madrid is the flattest at 9.6%.
+- The season is not getting longer: most regions move by less than one high-season month.
+- 74 dbt nodes (66 data tests), pytest and `terraform validate` run on every push.
+
+## Findings
+
+| Finding | Number |
+|---|---|
+| Most seasonal regions (busiest month share of yearly stays, 2012-2019) | Cantabria 20.3%, Asturias 19.9%, Balears 19.1% |
+| Flattest regions | Madrid 9.6%, Canarias 10.0%, Castilla-La Mancha 10.4% |
+| Typical peak month | August in 18 of 19 regions; October in Madrid |
+| Spain, peak month share of yearly stays | 13.72% (2019) → 13.15% (2025), peak in August in both years |
+| Change in high-season months, 2012-2019 vs 2022-2025 | Ceuta +0.88, Melilla and Castilla-La Mancha +0.63, Balears 5.5 → 6.0, Castilla y León -0.63 |
+| Share of overnight stays from abroad, 2025 | Balears 91.8%, Canarias 87.2%, Castilla-La Mancha 17.0% |
+| Longest average stay, 2025 | Canarias 6.44 nights, Balears 5.09; shortest Castilla y León 1.67 |
+| Spain, overnight stays January-October | 307,689,456 (2019) → 327,482,963 (2025) → 332,362,722 (2026): +8.0% on 2019, +1.5% on 2025 |
+
+The monthly average hides the season: in a region with a sharp peak, one month carries about
+a fifth of the year, so capacity and staffing planning depends on the peak, not on the mean.
+
 | | |
 |---|---|
 | Source | INE (Spanish National Statistics Institute), *Encuesta de ocupación hotelera*, table 2074: hotel travellers and overnight stays |
@@ -9,10 +34,25 @@
 | Coverage | January 1999 → latest published month (October 2026), national, 19 regions and 50 provinces |
 | Grain (staging) | one series (territory, measure, residence) and month: 140,280 rows, 420 series |
 | Grain (silver) | `slv_hotel_occupancy_monthly`: one territory, measure, residence group and month (140,280 rows); `slv_territories`: one territory (70 rows: Spain, 19 regions, 50 provinces) |
+| Grain (gold) | see the star schema below |
 
-## Status
+## Architecture
 
-Stage 4 of 5: extract and bronze, staging, silver and gold models, and the Azure deployment (`infra/`, ADR 0001). Delivery follows.
+```
+INE Tempus CSV (whole table, 13 MB) ──► extract.py ──► bronze/year=YYYY/hotel_occupancy.csv
+                                        3 retries, a year is rewritten only if it changed
+                                             │
+                                             ▼
+                                        dbt staging: stg_hotel_occupancy (renamed, text kept)
+                                             ▼
+                                        dbt silver:  slv_hotel_occupancy_monthly (typed, flagged)
+                                                     slv_territories (one row per territory)
+                                             ▼
+                                        dbt gold:    dim_date, dim_territory, dim_residence
+                                                     fct_hotel_monthly, fct_seasonality_yearly
+                                             ▼
+                                        analyses: seasonality, season length, foreign share
+```
 
 ## Notes on the source
 
@@ -79,6 +119,44 @@ Run on the full data (1999 → October 2026), regions only:
    overnight stays in Balears and 87.2% in Canarias, against 17.0% in Castilla-La Mancha.
    Average stay is longest in Canarias (6.44 nights) and Balears (5.09) and shortest in
    Castilla y León (1.67).
+
+## Cloud (Azure, Terraform)
+
+[`infra/main.tf`](infra/main.tf) calls the shared module
+[`infra/modules/azure-data-platform`](../../infra/modules/azure-data-platform) and adds a Data Factory
+pipeline that runs the pipeline notebook on a job cluster, triggered monthly (day 28) with 3 retries.
+
+```
+Data Factory (monthly trigger, 3 retries)
+   └─> Databricks job cluster ──> extract.py ──> ADLS bronze
+                                  dbt build  ──> silver ──> gold
+          (managed identity + RBAC, no keys)
+```
+
+Design and cost controls: [ADR 0001](docs/adr/0001-cloud-design.md). CI validates the configuration on
+every push; it is deployed only on purpose (`terraform apply`) and removed with `terraform destroy`.
+
+## Tests
+
+`dbt build` runs 66 data tests on silver and gold (74 nodes in total): `unique`, `not_null`,
+`accepted_values`, `relationships` and eight singular tests in `dbt/tests`, including the
+join-inflation check and the reconciliation of gold against silver. A failing test stops the
+run with exit code 1, so bad data never reaches gold. pytest covers the extract with no network
+access, and `terraform validate` checks the infrastructure. The same `scripts/check_all.sh` runs
+locally and in GitHub Actions, on a small committed fixture.
+
+## Decisions
+
+- [ADR 0001](docs/adr/0001-cloud-design.md): cloud design and cost controls.
+- [ADR 0002](docs/adr/0002-missing-values-as-null-with-flags.md): missing values become NULL with flags.
+- [ADR 0003](docs/adr/0003-territory-keys-and-additive-levels.md): territory keys and additive levels.
+
+## Limits
+
+- The survey covers hotels only (not apartments, campsites or rural lodging).
+- Overnight stays and travellers are counted at the establishment; they are not a measure of
+  tourism spending.
+- INE revises recent months, so the extract rewrites a year whenever its content changes.
 
 ## Run
 

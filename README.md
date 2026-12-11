@@ -14,6 +14,7 @@ way a data team scales from one pipeline to many.
 | Pipeline | Source | Question | Status |
 |---|---|---|---|
 | [unemployment](pipelines/unemployment) | SEPE | Where does unemployment fall fastest, and which sectors drive it? | delivered |
+| [hotel_occupancy](pipelines/hotel_occupancy) | INE table 2074 | How seasonal is tourism in each region, and is the season getting longer? | delivered |
 
 Planned pipelines and the progress log: [ROADMAP.md](ROADMAP.md).
 
