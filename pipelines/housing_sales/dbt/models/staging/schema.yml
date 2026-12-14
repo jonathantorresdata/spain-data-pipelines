@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_housing_sales
+    description: >
+      Housing transactions as published by the INE (table 6150).
+      Grain: one territory (national, region or province), housing type and month.
+    columns:
+      - name: national_total
+        data_tests: [not_null]
+      - name: housing_type_label
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["Viviendas: Total", "Vivienda nueva", "Vivienda usada", "Vivienda libre", "Vivienda protegida"]
+      - name: period_code
+        data_tests: [not_null]
+      - name: month_start
+        data_tests: [not_null]
+      - name: value_raw
+        data_tests: [not_null]
