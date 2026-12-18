@@ -1,0 +1,77 @@
+version: 2
+
+models:
+  - name: slv_housing_sales_monthly
+    description: >
+      Housing transactions, cleaned. Grain: one territory, housing type and month. Values are
+      integers (INE dot thousands removed). The source has no missing or censored values; an
+      unparseable figure would be NULL and flagged in `is_unparseable`, never dropped. Real
+      zeros are kept and flagged in `is_zero`. Housing types come from two splits of the total
+      (age, regime) that must not be added together.
+    columns:
+      - name: observation_key
+        description: "Surrogate key: territory, housing type and month. Unique per row."
+        data_tests: [unique, not_null]
+      - name: territory_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('slv_territories')
+                field: territory_key
+      - name: housing_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["total", "new", "second_hand", "free", "protected"]
+      - name: housing_split
+        description: "Which split of the total the type belongs to: all, age or regime."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["all", "age", "regime"]
+      - name: month_start
+        description: "First day of the month the figure refers to."
+        data_tests: [not_null]
+      - name: transactions
+        description: "Number of housing transactions registered in the month."
+        data_tests: [not_null]
+      - name: is_unparseable
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [false]
+      - name: is_zero
+        description: "True when the published count is 0 (a real zero, not a missing value)."
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [true, false]
+
+  - name: slv_territories
+    description: >
+      Territory reference data. Grain: one territory (Spain, an autonomous community or a
+      province), identified by level and code. Single-province regions appear at both levels.
+    columns:
+      - name: territory_key
+        data_tests: [unique, not_null]
+      - name: territory_level
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["national", "region", "province"]
+      - name: territory_code
+        data_tests: [not_null]
+      - name: territory_name
+        data_tests: [not_null]
+      - name: is_single_province_region
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [true, false]
