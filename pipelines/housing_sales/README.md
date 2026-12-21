@@ -2,8 +2,10 @@
 
 **Question:** where are home sales growing, new vs second-hand?
 
-> Work in progress: stages 1 (extract and bronze) and 2 (silver) are done. The gold layer, cloud
-> deployment and findings follow in the next stages.
+> Work in progress: stages 1 (extract and bronze), 2 (silver) and 3 (gold) are done. Cloud
+> deployment and the final findings follow in the next stages.
+
+**Technique:** incremental dbt model with late-arriving data (merge with a lookback window).
 
 ## Source
 
@@ -44,6 +46,38 @@ every issue is flagged in a column and covered by a test.
 | Nine single-province regions (Asturias, Balears, Cantabria, Madrid, Murcia, Navarra, La Rioja, Ceuta, Melilla) are published as region and as province | Both rows are kept; `is_single_province_region` marks them so gold can avoid double counting. |
 | Provinces should add up to their region and to Spain | Tested for every housing type and month: 0 differences across 238 months. |
 | Plausible range | A test fails if a monthly count is negative or above 150,000 (the national maximum is 83,713, January 2007). |
+
+## Gold layer (star schema)
+
+| Model | Grain | Rows |
+|---|---|---|
+| `dim_date` | one calendar month | 238 |
+| `dim_territory` | one territory (Spain, region or province); `is_additive_level` true for provinces only | 72 |
+| `dim_housing_type` | one housing type and its split (all, age, regime) | 5 |
+| `fct_housing_sales_monthly` | one territory, housing type and month (incremental) | 85,680 |
+| `fct_housing_sales_yearly` | one territory and calendar year, new vs second-hand and year-on-year growth | 1,440 |
+
+### Technique: incremental merge with a lookback window
+
+The INE revises recent months, so `fct_housing_sales_monthly` is incremental with
+`unique_key = observation_key`. Each run reprocesses every month from 6 months
+(`lookback_months`) before the newest loaded month and merges by key (existing rows are
+replaced, new months added); older months are not touched, and `--full-refresh` rebuilds all.
+`tests/test_incremental.py` proves it on the fixture: a second run gives an identical table,
+a revised value inside the window is merged without adding rows, and a revision outside the
+window is only picked up by a full refresh.
+
+### Gold tests
+
+Relationships from both facts to every dimension, a join-inflation check (facts keep the rows
+of silver and of their dimensions), reconciliation of gold totals with silver, and yearly
+totals equal to the sum of the monthly rows.
+
+### Analyses (`dbt/analyses`)
+
+1. New vs second-hand change by region, 2019 → 2025. Spain: new +66.0%, second-hand +35.1%.
+2. Share of new housing in Spain: 50.4% in 2008, 18.4% in 2019, 21.7% in 2025.
+3. Seasonality: December is the weakest month (7.1% of the yearly total on average).
 
 ## How to run
 

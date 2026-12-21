@@ -7,7 +7,7 @@ Sources are public Spanish open data that need no API key.
 |---|---|---|---|---|
 | 1 | `unemployment` | SEPE — registered unemployment by municipality, monthly CSV | Where does unemployment fall fastest, and which sectors drive it? | done |
 | 2 | `hotel_occupancy` | INE table 2074 — hotel travellers and overnight stays | How seasonal is tourism in each region, and is the season getting longer? | done |
-| 3 | `housing_sales` | INE table 6150 — housing transactions | Where are home sales growing, new vs second-hand? | stage 2/5 |
+| 3 | `housing_sales` | INE table 6150 — housing transactions | Where are home sales growing, new vs second-hand? | stage 3/5. Technique: incremental dbt model with late-arriving data (merge with a lookback window) |
 | 4 | `rail_punctuality` | Renfe open data — punctuality commitment | Which services meet their punctuality commitment? | planned |
 | 5 | `climate_capitals` | Open-Meteo archive — daily weather for provincial capitals | Which capitals warm fastest since 2000? | planned |
 | 6 | `commuter_rail_ridership` | Renfe open data — commuter ridership by time band | When and where do commuter trains fill up? | planned |
@@ -28,3 +28,4 @@ Sources are public Spanish open data that need no API key.
 | 2026-12-11 | hotel_occupancy | 5 | Delivery: full README with findings (Cantabria peak month 20.3% of yearly stays, Spain Jan-Oct stays 332,362,722 in 2026, +8.0% on 2019), ADRs 0002 (missing values) and 0003 (territory keys), root README updated; pipeline closed |
 | 2026-12-14 | housing_sales | 1 | INE table 6150 split into one bronze file per year (2007-2026, 85,320 rows, 72 territories, 5 housing types); idempotent extract, staging model, CI fixture |
 | 2026-12-18 | housing_sales | 2 | Silver layer: 85,680 territory-month-type rows typed (no missing values in the source), 117 real zeros flagged, splits by age and by regime proven to add up to the total, provinces reconcile to regions and Spain; 32 dbt tests pass |
+| 2026-12-21 | housing_sales | 3 | Gold star schema: 3 dimensions and 2 facts (85,680 monthly rows with incremental merge and 6-month lookback, 1,440 territory-years), idempotency and late-revision test, 3 analyses (Spain new housing +66.0% vs second-hand +35.1% from 2019 to 2025); 71 dbt nodes pass |
