@@ -1,0 +1,99 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: "Grain: one calendar month, continuous from the first to the last month in the data."
+    columns:
+      - name: month_start
+        data_tests: [unique, not_null]
+      - name: month_number
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+      - name: is_latest_month
+        data_tests: [not_null]
+
+  - name: dim_housing_type
+    description: "Grain: one housing type. Types belong to the age or regime split and are not additive across splits."
+    columns:
+      - name: housing_type
+        data_tests:
+          - unique
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["total", "new", "second_hand", "free", "protected"]
+
+  - name: dim_territory
+    description: >
+      Grain: one territory (Spain, an autonomous community or a province). Only provinces
+      are additive (`is_additive_level`).
+    columns:
+      - name: territory_key
+        data_tests: [unique, not_null]
+      - name: territory_level
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["national", "region", "province"]
+      - name: territory_name
+        data_tests: [not_null]
+      - name: is_additive_level
+        data_tests: [not_null]
+
+  - name: fct_housing_sales_monthly
+    description: >
+      Grain: one territory, housing type and month. Incremental model: each run merges the
+      last `lookback_months` (default 6) months again so late revisions from the INE replace
+      the old values; older months stay untouched.
+    columns:
+      - name: observation_key
+        data_tests: [unique, not_null]
+      - name: territory_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_territory')
+                field: territory_key
+      - name: housing_type
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_housing_type')
+                field: housing_type
+      - name: month_start
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: month_start
+      - name: transactions
+        data_tests:
+          - not_null
+
+  - name: fct_housing_sales_yearly
+    description: >
+      Grain: one territory and calendar year (total, new and second-hand sales, new share and
+      year-on-year growth). Growth is only computed between two complete years.
+    columns:
+      - name: territory_year_key
+        data_tests: [unique, not_null]
+      - name: territory_key
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_territory')
+                field: territory_key
+      - name: months_reported
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+      - name: is_complete_year
+        data_tests: [not_null]
