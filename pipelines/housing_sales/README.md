@@ -2,8 +2,8 @@
 
 **Question:** where are home sales growing, new vs second-hand?
 
-> Work in progress: stages 1 (extract and bronze), 2 (silver) and 3 (gold) are done. Cloud
-> deployment and the final findings follow in the next stages.
+> Work in progress: stages 1 (extract and bronze), 2 (silver), 3 (gold) and 4 (cloud) are done. The
+> final findings follow in the next stage.
 
 **Technique:** incremental dbt model with late-arriving data (merge with a lookback window).
 
@@ -78,6 +78,15 @@ totals equal to the sum of the monthly rows.
 1. New vs second-hand change by region, 2019 → 2025. Spain: new +66.0%, second-hand +35.1%.
 2. Share of new housing in Spain: 50.4% in 2008, 18.4% in 2019, 21.7% in 2025.
 3. Seasonality: December is the weakest month (7.1% of the yearly total on average).
+
+## Cloud (Terraform on Azure)
+
+`infra/main.tf` calls the shared module `infra/modules/azure-data-platform` (resource group,
+ADLS Gen2 with bronze/silver/gold, Databricks, Data Factory) and adds a Data Factory pipeline
+that runs the notebook on a job cluster, with a monthly trigger (day 28, 06:00 UTC) and 3
+retries 15 minutes apart. Retries are safe because the extract and the incremental merge are
+idempotent. It is validated in CI (`terraform fmt` and `validate`) and never applied from CI.
+Design and cost controls: [ADR 0001](docs/adr/0001-cloud-design.md).
 
 ## How to run
 
