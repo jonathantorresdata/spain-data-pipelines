@@ -7,8 +7,8 @@ Sources are public Spanish open data that need no API key.
 |---|---|---|---|---|
 | 1 | `unemployment` | SEPE — registered unemployment by municipality, monthly CSV | Where does unemployment fall fastest, and which sectors drive it? | done |
 | 2 | `hotel_occupancy` | INE table 2074 — hotel travellers and overnight stays | How seasonal is tourism in each region, and is the season getting longer? | done |
-| 3 | `housing_sales` | INE table 6150 — housing transactions | Where are home sales growing, new vs second-hand? | stage 4/5. Technique: incremental dbt model with late-arriving data (merge with a lookback window) |
-| 4 | `rail_punctuality` | Renfe open data — punctuality commitment | Which services meet their punctuality commitment? | planned |
+| 3 | `housing_sales` | INE table 6150 — housing transactions | Where are home sales growing, new vs second-hand? | done. Technique: incremental dbt model with late-arriving data (merge with a lookback window) |
+| 4 | `rail_punctuality` | Renfe open data — punctuality commitment | Which services meet their punctuality commitment? | stage 0/5 |
 | 5 | `climate_capitals` | Open-Meteo archive — daily weather for provincial capitals | Which capitals warm fastest since 2000? | planned |
 | 6 | `commuter_rail_ridership` | Renfe open data — commuter ridership by time band | When and where do commuter trains fill up? | planned |
 
@@ -30,3 +30,4 @@ Sources are public Spanish open data that need no API key.
 | 2026-12-18 | housing_sales | 2 | Silver layer: 85,680 territory-month-type rows typed (no missing values in the source), 117 real zeros flagged, splits by age and by regime proven to add up to the total, provinces reconcile to regions and Spain; 32 dbt tests pass |
 | 2026-12-21 | housing_sales | 3 | Gold star schema: 3 dimensions and 2 facts (85,680 monthly rows with incremental merge and 6-month lookback, 1,440 territory-years), idempotency and late-revision test, 3 analyses (Spain new housing +66.0% vs second-hand +35.1% from 2019 to 2025); 71 dbt nodes pass |
 | 2026-12-22 | housing_sales | 4 | Azure deployment with Terraform: shared module + Data Factory pipeline on a job cluster, monthly trigger (day 28) with 3 retries, safe because extract and incremental merge are idempotent; ADR 0001 on cloud design and cost controls; `terraform validate` passes in CI |
+| 2026-12-23 | housing_sales | 5 | Delivery: full README with findings (Spain new housing +66.0% vs second-hand +35.1% from 2019 to 2025; January-October 2026 sales -5.7% on 2025), ADRs 0002 (incremental merge with lookback) and 0003 (territory keys and splits), root README updated; pipeline closed |
