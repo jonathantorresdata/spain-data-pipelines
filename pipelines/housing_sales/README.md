@@ -2,10 +2,32 @@
 
 **Question:** where are home sales growing, new vs second-hand?
 
-> Work in progress: stages 1 (extract and bronze), 2 (silver), 3 (gold) and 4 (cloud) are done. The
-> final findings follow in the next stage.
+## In 30 seconds
 
-**Technique:** incremental dbt model with late-arriving data (merge with a lookback window).
+- 85,680 territory-month-type rows (72 territories, 5 housing types, January 2007 to October 2026)
+  from INE table 6150, modelled into a star schema with dbt on DuckDB.
+- Spain, 2019 to 2025: new housing sales grew 66.0% (92,946 to 154,332), second-hand 35.1%
+  (412,521 to 557,211).
+- Technique: an incremental dbt model with a 6-month lookback window that absorbs late INE
+  revisions, proven idempotent by a test.
+- 71 dbt nodes (63 data tests), pytest and `terraform validate` run on every push.
+
+## Findings
+
+| Finding | Number |
+|---|---|
+| Spain, total sales | 505,467 (2019) → 711,543 (2025), 2020: -16.9%, 2021: +34.8% |
+| Spain, new vs second-hand, 2019 → 2025 | new +66.0%, second-hand +35.1% |
+| Regions where new housing grew most, 2019 → 2025 | Melilla +169.1%, Murcia +133.9%, Andalucía +105.5% |
+| Regions where second-hand grew most | Asturias +94.9%, Castilla y León +75.0%, Castilla-La Mancha +72.5% (Ceuta +68.9% on small counts) |
+| Weakest regions | Balears: new +17.1%, second-hand +2.7%; Madrid: new +5.0%, second-hand +16.7% |
+| Share of new housing in Spain | 50.4% (2008) → 18.4% (2019) → 21.7% (2025) |
+| Spain, January-October | 431,713 (2019) → 599,334 (2025) → 564,920 (2026): +30.9% on 2019, -5.7% on 2025 |
+| Seasonality | December is the weakest month (7.1% of the yearly total, average of 2015-2019 and 2022-2025) |
+
+New housing fell from half of all sales in 2008 to about a fifth since 2015, so national growth
+is driven mostly by the second-hand market in absolute terms, while new housing grows faster in
+percentage terms from a small base.
 
 ## Source
 
@@ -18,6 +40,25 @@
 | Bronze | one file per year, `data/housing_sales/bronze/year=YYYY/housing_sales.csv` (20 files, 85,680 rows) |
 | Grain (staging) | one territory, housing type and month: 85,680 rows, 72 territories, 5 housing types |
 | Grain (silver) | `slv_housing_sales_monthly`: one territory, housing type and month (85,680 rows); `slv_territories`: one territory (72 rows: Spain, 19 regions, 52 provinces) |
+
+## Architecture
+
+```
+INE Tempus CSV (whole table, ~6 MB) ──► extract.py ──► bronze/year=YYYY/housing_sales.csv
+                                        3 retries, a year is rewritten only if it changed
+                                             │
+                                             ▼
+                                        dbt staging: stg_housing_sales (renamed, text kept)
+                                             ▼
+                                        dbt silver:  slv_housing_sales_monthly (typed, flagged)
+                                                     slv_territories (one row per territory)
+                                             ▼
+                                        dbt gold:    dim_date, dim_territory, dim_housing_type
+                                                     fct_housing_sales_monthly (incremental merge)
+                                                     fct_housing_sales_yearly
+                                             ▼
+                                        analyses: new vs second-hand, share of new, seasonality
+```
 
 ## Notes on the source
 
@@ -75,6 +116,8 @@ totals equal to the sum of the monthly rows.
 
 ### Analyses (`dbt/analyses`)
 
+Run on the full data (to October 2026), regions only, complete years only:
+
 1. New vs second-hand change by region, 2019 → 2025. Spain: new +66.0%, second-hand +35.1%.
 2. Share of new housing in Spain: 50.4% in 2008, 18.4% in 2019, 21.7% in 2025.
 3. Seasonality: December is the weakest month (7.1% of the yearly total on average).
@@ -95,3 +138,29 @@ pip install -r requirements.txt
 python pipelines/housing_sales/run.py     # extract to bronze + dbt build
 pytest pipelines/housing_sales            # unit tests, no network
 ```
+
+## Tests
+
+`dbt build` runs 63 data tests on staging, silver and gold (71 nodes in total): `unique`,
+`not_null`, `accepted_values`, `relationships` and seven singular tests in `dbt/tests`,
+including the join-inflation check, the split and hierarchy reconciliations and the
+reconciliation of gold against silver. A failing test stops the run with exit code 1, so bad
+data never reaches gold. pytest covers the extract with no network access and the incremental
+behaviour on the fixture, and `terraform validate` checks the infrastructure. The same
+`scripts/check_all.sh` runs locally and in GitHub Actions.
+
+## Known limitations
+
+- The incremental window is 6 months: a revision older than that needs `--full-refresh`.
+- Counts are transactions registered by INE, not prices: the pipeline says nothing about
+  affordability.
+- Small territories (Ceuta, Melilla) have counts in the tens or hundreds, so percentage changes
+  there are volatile.
+- Terraform is validated in CI but never applied: no cloud resources have been deployed.
+- 2020 and 2021 are distorted by COVID, so trend comparisons use 2019 and 2025.
+
+## Decisions
+
+- [ADR 0001](docs/adr/0001-cloud-design.md): cloud design and cost controls.
+- [ADR 0002](docs/adr/0002-incremental-merge-with-lookback.md): incremental fact with a lookback window.
+- [ADR 0003](docs/adr/0003-territory-keys-and-split-types.md): territory keys and the two housing-type splits.
