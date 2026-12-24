@@ -1,0 +1,17 @@
+name: commuter_rail_ridership
+version: "1.0.0"
+config-version: 2
+profile: commuter_rail_ridership
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+target-path: "target"
+vars:
+  bronze_dir: "{{ env_var('BRONZE_DIR') }}"
+models:
+  commuter_rail_ridership:
+    staging: { +materialized: view, +schema: staging }
+    silver: { +materialized: table, +schema: silver }
+    gold: { +materialized: table, +schema: gold }

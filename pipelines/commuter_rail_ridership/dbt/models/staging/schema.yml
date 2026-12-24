@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: stg_ridership
+    description: >
+      Grain: one station, half-hour time band and commuter network (nucleo), as published by
+      Renfe in the "passengers by time band" file. Typical-day profile, no calendar date.
+      Values are kept as text.
+    columns:
+      - name: station_code
+        tests: [not_null]
+      - name: nucleo
+        tests: [not_null]
+      - name: time_band
+        tests: [not_null]
+      - name: boarded_raw
+        tests: [not_null]
+      - name: alighted_raw
+        tests: [not_null]
+
+  - name: stg_stations
+    description: >
+      Grain: one station in one dated copy of the Renfe station list (station_code +
+      snapshot_date). Coordinates stay as text.
+    columns:
+      - name: station_code
+        tests: [not_null]
+      - name: snapshot_date
+        tests: [not_null]
