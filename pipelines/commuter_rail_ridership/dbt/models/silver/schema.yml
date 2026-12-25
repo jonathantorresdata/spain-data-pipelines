@@ -40,3 +40,56 @@ models:
         tests: [not_null]
       - name: is_metre_gauge
         tests: [not_null]
+
+  - name: silver_ridership
+    description: >
+      Grain: one station, commuter network (nucleo) and half-hour band of the typical-day
+      profile (ridership_key). Staging rows with a repeated key are summed, not dropped
+      (source_rows and has_repeated_key record it). Passengers are boarding and alighting
+      counts of a typical day, not of a calendar date.
+    columns:
+      - name: ridership_key
+        description: station_code, nucleo and band start minute joined with pipes.
+        tests: [unique, not_null]
+      - name: station_code
+        tests: [not_null]
+      - name: station_name
+        tests: [not_null]
+      - name: nucleo
+        description: Commuter network, taken from the bronze folder name (lower-case ASCII, for example asturias_am).
+        tests:
+          - not_null
+          - accepted_values:
+              values: [asturias, asturias_am, barcelona, bilbao, cadiz, cantabria, cantabria_am, galicia_am, leon_am, madrid, malaga, murcia, murcia_am, pais_vasco_am, san_sebastian, sevilla, valencia, zaragoza]
+      - name: time_band
+        tests: [not_null]
+      - name: band_start_minute
+        description: Minutes after midnight at which the band starts (0 to 1410).
+        tests:
+          - not_null
+          - accepted_values:
+              quote: false
+              values: [0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330, 360, 390, 420, 450, 480, 510, 540, 570, 600, 630, 660, 690, 720, 750, 780, 810, 840, 870, 900, 930, 960, 990, 1020, 1050, 1080, 1110, 1140, 1170, 1200, 1230, 1260, 1290, 1320, 1350, 1380, 1410]
+      - name: boarded
+        description: Passengers boarding in the band; NULL only if the source value is not a number.
+        tests: [not_null]
+      - name: alighted
+        tests: [not_null]
+      - name: source_rows
+        description: Number of staging rows summed into this row (1 unless the key was repeated).
+        tests: [not_null]
+      - name: has_repeated_key
+        tests:
+          - accepted_values:
+              values: [true, false]
+      - name: is_unparseable
+        tests:
+          - accepted_values:
+              values: [false]
+      - name: in_station_list
+        description: >
+          False when the station code is missing from the Renfe station list (Renfe's list is
+          incomplete for some networks).
+        tests:
+          - accepted_values:
+              values: [true, false]
