@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: silver_stations
+    description: >
+      Grain: one station in one dated copy of the Renfe station list (station_code +
+      snapshot_date). Typed and flagged version of the staging model; nothing is dropped.
+      Foreign stations (France, Portugal) stay and are flagged with is_in_spain.
+    columns:
+      - name: station_snapshot_key
+        description: station_code and snapshot_date joined with a pipe; the unique key of the grain.
+        tests:
+          - unique
+          - not_null
+      - name: station_code
+        description: Five-digit Renfe station code (left-padded with zeros).
+        tests:
+          - not_null
+      - name: snapshot_date
+        tests:
+          - not_null
+      - name: station_name
+        tests: [not_null]
+      - name: latitude
+        description: Decimal degrees; NULL only if the source value is not a number.
+        tests: [not_null]
+      - name: longitude
+        tests: [not_null]
+      - name: has_valid_coordinates
+        tests:
+          - accepted_values:
+              values: [true]
+      - name: is_in_spain
+        tests:
+          - not_null
+          - accepted_values:
+              values: [true, false]
+      - name: is_commuter_station
+        description: Renfe flag CERCANIAS = SI.
+        tests: [not_null]
+      - name: is_metre_gauge
+        tests: [not_null]
