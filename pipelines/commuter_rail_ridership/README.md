@@ -2,7 +2,7 @@
 
 **Question:** when and where do commuter trains fill up?
 
-> Stage 2 of 5 (silver). Findings, grain tables and the full architecture are added
+> Stage 3 of 5 (gold). Findings, grain tables and the full architecture are added
 > as the stages are delivered.
 
 ## Source
@@ -45,10 +45,44 @@ Data-quality decisions (nothing is dropped silently):
   accepted values, a plausible range for counts, boarded equals alighted per network, and
   silver totals equal to staging.
 
+## Gold layer
+
+Star schema: three dimensions and two facts. The profile has no calendar date, so there is no
+date dimension; the time axis is the half-hour band.
+
+| Model | Grain | Rows |
+|---|---|---|
+| `dim_station` | one version of one station (SCD type 2, from the snapshot) plus an `unknown` member | 1,035 |
+| `dim_nucleo` | one commuter network | 18 |
+| `dim_time_band` | one half-hour band (with `day_part`) | 41 |
+| `fct_ridership_band` | station, network and half-hour band | 23,384 |
+| `fct_station_profile` | station and network, whole typical day | 778 |
+
+- **Stations missing from the list.** The facts join to the current version of each station.
+  The 14,867 fact rows of stations that Renfe's list does not contain (743,639 of 1,493,468
+  boarded passengers) point to the `unknown` member, so they stay in every total.
+- **Checks.** A singular test proves that joining the fact to all dimensions keeps its row
+  count, that the facts equal silver, and that passenger totals match silver exactly. Another
+  proves that every station has exactly one current version and no overlapping versions.
+- **Analyses** (`dbt/analyses`): busiest stations in the morning peak, daily profile by
+  network, and origin versus destination stations. In the real data the morning peak
+  (06:00-09:29) holds 29.7% of boardings and the evening peak (16:00-19:59) 24.9%; Madrid-Atocha
+  Cercanías has the most morning boardings (47,102) and Parla the most one-directional flow
+  (11,135 boarded against 1,227 alighted).
+
 ## Technique
 
 A dbt snapshot (SCD type 2) of the station list: every extract keeps a dated copy of the
-station file, and the snapshot records when a station's attributes change. Built in stages 2-3.
+station file, and the snapshot records when a station's attributes change. The snapshot `snap_stations` reads the newest copy (`silver_stations_latest`) and uses the
+`check` strategy on the station attributes, with the copy date as `dbt_valid_from`, so a new
+version opens only when something really changed and rerunning on the same copy changes
+nothing. `dim_station` exposes the versions with `valid_from`, `valid_to` and `is_current`.
+
+`tests/test_snapshot.py` proves it on a temporary copy of the fixture: a second dated copy
+where one station moves, one is renamed, one disappears and one appears gives exactly three
+new rows, closes the old versions on the new date, leaves every other station untouched, and
+a further build changes nothing. On the real data there is one copy so far (1,034 stations),
+so history will only appear as new copies are collected.
 
 ## How to run
 
