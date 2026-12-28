@@ -1,0 +1,112 @@
+version: 2
+
+models:
+  - name: dim_station
+    description: >
+      Grain: one version of one station (station_sk = station_code + valid_from), SCD type 2
+      built from the dbt snapshot of the Renfe station list, plus one 'unknown' member for
+      ridership stations that the list does not contain. Facts join to the current version.
+    columns:
+      - name: station_sk
+        description: Surrogate key of the version.
+        tests: [unique, not_null]
+      - name: station_code
+        description: Natural key; NULL only on the unknown member.
+      - name: valid_from
+        tests: [not_null]
+      - name: is_current
+        description: True for the open version of each station (valid_to is NULL).
+        tests:
+          - not_null
+          - accepted_values:
+              values: [true, false]
+
+  - name: dim_nucleo
+    description: >
+      Grain: one commuter network (nucleo_key). Station counts come from silver ridership.
+    columns:
+      - name: nucleo_key
+        tests: [unique, not_null]
+      - name: nucleo_name
+        tests: [not_null]
+      - name: station_count
+        tests: [not_null]
+      - name: stations_missing_from_list
+        description: Stations of the network that the Renfe station list does not contain.
+        tests: [not_null]
+
+  - name: dim_time_band
+    description: >
+      Grain: one half-hour band of the day (band_key = minutes after midnight at the start).
+      day_part is a declared rule: night < 06:00, morning_peak 06:00-09:29, midday 09:30-15:59,
+      evening_peak 16:00-19:59, evening from 20:00.
+    columns:
+      - name: band_key
+        tests: [unique, not_null]
+      - name: day_part
+        tests:
+          - not_null
+          - accepted_values:
+              values: [night, morning_peak, midday, evening_peak, evening]
+      - name: start_hour
+        tests:
+          - not_null
+
+  - name: fct_ridership_band
+    description: >
+      Grain: one station, commuter network and half-hour band of the typical-day profile
+      (ridership_key); same rows as silver_ridership. Measures boarded and alighted are
+      additive. station_sk is the current station version, or 'unknown' when Renfe's list
+      does not contain the station. No date dimension: the source has no calendar date.
+    columns:
+      - name: ridership_key
+        tests: [unique, not_null]
+      - name: station_sk
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_station')
+              field: station_sk
+      - name: nucleo_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_nucleo')
+              field: nucleo_key
+      - name: band_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_time_band')
+              field: band_key
+      - name: boarded
+        tests: [not_null]
+      - name: alighted
+        tests: [not_null]
+
+  - name: fct_station_profile
+    description: >
+      Grain: one station and commuter network for the whole typical day (station_nucleo_key).
+      Totals, morning and evening peak boardings and alightings, share of boardings in the two
+      peaks, and the busiest boarding band.
+    columns:
+      - name: station_nucleo_key
+        tests: [unique, not_null]
+      - name: station_sk
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_station')
+              field: station_sk
+      - name: nucleo_key
+        tests:
+          - relationships:
+              to: ref('dim_nucleo')
+              field: nucleo_key
+      - name: station_name
+        description: Name as written in the ridership file (the station list does not contain every station).
+        tests: [not_null]
+      - name: boarded_total
+        tests: [not_null]
+      - name: peak_boarding_share_pct
+        description: Percent of the day's boardings that happen in the morning and evening peaks (NULL if a station has no boardings).
