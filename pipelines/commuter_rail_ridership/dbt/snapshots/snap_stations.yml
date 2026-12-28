@@ -1,0 +1,26 @@
+snapshots:
+  - name: snap_stations
+    description: >
+      SCD type 2 history of the Renfe station list. Grain: one version of one station
+      (station_code + dbt_valid_from). A new version opens only when the name, coordinates,
+      address, province, country or a flag changes; dbt_valid_from is the date of the station
+      list copy where the change was first seen, and dbt_valid_to is NULL for the current version.
+    relation: ref('silver_stations_latest')
+    config:
+      schema: snapshots
+      unique_key: station_code
+      strategy: check
+      updated_at: snapshot_date
+      check_cols:
+        - station_name
+        - latitude
+        - longitude
+        - address
+        - postal_code
+        - town
+        - province
+        - country
+        - is_commuter_station
+        - is_metre_gauge
+        - common_station
+      hard_deletes: invalidate

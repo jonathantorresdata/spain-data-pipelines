@@ -93,3 +93,11 @@ models:
         tests:
           - accepted_values:
               values: [true, false]
+
+  - name: silver_stations_latest
+    description: >
+      Grain: one station in the most recent dated copy of the station list (station_code).
+      Input of the SCD type 2 snapshot snap_stations.
+    columns:
+      - name: station_code
+        tests: [unique, not_null]
