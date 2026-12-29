@@ -2,7 +2,7 @@
 
 **Question:** when and where do commuter trains fill up?
 
-> Stage 3 of 5 (gold). Findings, grain tables and the full architecture are added
+> Stage 4 of 5 (cloud). Findings, grain tables and the full architecture are added
 > as the stages are delivered.
 
 ## Source
@@ -83,6 +83,16 @@ where one station moves, one is renamed, one disappears and one appears gives ex
 new rows, closes the old versions on the new date, leaves every other station untouched, and
 a further build changes nothing. On the real data there is one copy so far (1,034 stations),
 so history will only appear as new copies are collected.
+
+## Cloud
+
+`infra/main.tf` reuses the shared module `infra/modules/azure-data-platform` (data lake with
+bronze/silver/gold, Databricks, Data Factory) and adds a Data Factory pipeline with a weekly
+trigger (Monday 05:00 UTC, 3 retries). Weekly runs matter here: the station history only grows
+when a dated copy of the station list is taken. Reruns are safe because the extract rewrites
+only changed files and the snapshot opens a version only when an attribute changed. The
+configuration is validated in CI (`terraform fmt` and `terraform validate`), never applied.
+Design and cost controls: [ADR 0001](docs/adr/0001-cloud-design.md).
 
 ## How to run
 
