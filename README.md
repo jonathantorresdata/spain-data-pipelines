@@ -16,6 +16,7 @@ way a data team scales from one pipeline to many.
 | [unemployment](pipelines/unemployment) | SEPE | Where does unemployment fall fastest, and which sectors drive it? | delivered |
 | [hotel_occupancy](pipelines/hotel_occupancy) | INE table 2074 | How seasonal is tourism in each region, and is the season getting longer? | delivered |
 | [housing_sales](pipelines/housing_sales) | INE table 6150 | Where are home sales growing, new vs second-hand? | delivered |
+| [commuter_rail_ridership](pipelines/commuter_rail_ridership) | Renfe open data | When and where do commuter trains fill up? | delivered |
 
 Planned pipelines and the progress log: [ROADMAP.md](ROADMAP.md).
 
