@@ -2,8 +2,55 @@
 
 **Question:** when and where do commuter trains fill up?
 
-> Stage 4 of 5 (cloud). Findings, grain tables and the full architecture are added
-> as the stages are delivered.
+## In 30 seconds
+
+- 23,384 station-network-half-hour rows (769 stations, 18 Cercanías networks) from the Renfe
+  open data portal, modelled into a star schema with dbt on DuckDB.
+- The morning peak (06:00-09:29) holds 29.7% of boardings and the evening peak (16:00-19:59)
+  24.9%. Madrid alone has 907,489 of 1,493,468 boardings (60.8%), Barcelona 369,477 (24.7%).
+- Technique: a dbt snapshot (SCD type 2) of the station list, proven by a test that moves,
+  renames, removes and adds stations in a second dated copy.
+- 86 dbt nodes (75 data tests), pytest and `terraform validate` run on every push.
+
+## Findings
+
+| Finding | Number |
+|---|---|
+| Boardings = alightings across all networks | 1,493,468 each |
+| Boardings by part of the day | midday 33.3%, morning peak 29.7%, evening peak 24.9%, evening 11.1%, night 1.0% |
+| Networks by boardings | Madrid 907,489, Barcelona 369,477, Valencia 46,873 |
+| Busiest station in the morning peak | Madrid-Atocha Cercanías, 47,102 boardings (173,414 over the whole day) |
+| Strongest one-directional morning flow | Parla: 11,135 boarded against 1,227 alighted |
+| Stations missing from the Renfe station list | 480 of 769, holding 743,639 boardings (49.8%) |
+| Repeated source keys | 108, summed and flagged, totals unchanged |
+
+Commuter demand is concentrated in two networks. In the morning peak the net flow (boarded
+minus alighted, stations with at least 2,000 movements) is largest out of Parla (+9,908),
+Móstoles (+6,018) and Fuenlabrada (+5,418), and largest into Madrid-Nuevos Ministerios
+(-23,330), Madrid-Chamartín (-13,202) and Plaça de Catalunya (-10,970).
+
+## Architecture
+
+```
+Renfe open data (CSV, no key)
+  ridership: 18 networks        station list (changes over time)
+        │                              │
+        ▼ extract.py (3 retries, atomic writes, rewrite only if changed)
+bronze/nucleo=<network>/ridership.csv      bronze/stations/snapshot_date=YYYY-MM-DD/stations.csv
+        │                              │
+        ▼ dbt staging (views)          ▼
+stg_ridership                      stg_stations
+        ▼ dbt silver                   ▼
+silver_ridership                   silver_stations ──► silver_stations_latest
+        │                              │
+        │                              ▼ dbt snapshot (SCD type 2, check strategy)
+        │                          snap_stations
+        ▼ dbt gold (star schema)       ▼
+fct_ridership_band, fct_station_profile ◄── dim_station (versions + unknown), dim_nucleo, dim_time_band
+        ▼
+analyses: morning peak, daily profile, origin vs destination stations
+CI: pytest + dbt build on fixtures + terraform validate     Azure: Terraform module + Data Factory
+```
 
 ## Source
 
@@ -93,6 +140,35 @@ when a dated copy of the station list is taken. Reruns are safe because the extr
 only changed files and the snapshot opens a version only when an attribute changed. The
 configuration is validated in CI (`terraform fmt` and `terraform validate`), never applied.
 Design and cost controls: [ADR 0001](docs/adr/0001-cloud-design.md).
+
+## Tests
+
+`dbt build` runs 75 data tests on staging, silver, gold and the snapshot (86 nodes in total):
+`unique`, `not_null`, `accepted_values`, `relationships`, and seven singular tests in
+`dbt/tests`: boarded equals alighted per network, silver totals equal staging, gold totals
+equal silver, joins do not inflate rows, plausible ranges, station coordinates inside Europe
+and a consistent station history. A failing test stops the run with exit code 1, so bad data
+never reaches gold. pytest covers the extract with no network and the snapshot behaviour on
+the fixture. The same `scripts/check_all.sh` runs locally and in GitHub Actions.
+
+## Known limitations
+
+- The ridership file has no calendar date: it is a typical-day profile, so there is no trend,
+  seasonality or date dimension.
+- The Renfe station list lacks 480 of 769 ridership stations, so analyses by province or
+  coordinates cover only part of the passengers (50.2% of boardings). Network-level results
+  are complete.
+- Station history is empty for now: there is a single dated copy (1,034 stations), so the
+  SCD type 2 only shows change once more copies are collected by the weekly trigger.
+- Repeated source keys (108) are summed on the assumption that they are partial counts; the
+  source does not document them.
+- Terraform is validated in CI but never applied: no cloud resources have been deployed.
+
+## Decisions
+
+- [ADR 0001](docs/adr/0001-cloud-design.md): cloud design and cost controls.
+- [ADR 0002](docs/adr/0002-scd2-snapshot-of-the-station-list.md): SCD type 2 snapshot of the station list.
+- [ADR 0003](docs/adr/0003-keys-repeated-rows-and-unknown-station.md): keys, repeated rows and the unknown station member.
 
 ## How to run
 
